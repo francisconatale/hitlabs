@@ -58,7 +58,7 @@ export function ProjectCarousel({ images, title }: ProjectCarouselProps) {
           )}
 
           <div 
-            className="group relative overflow-hidden w-full bg-white flex items-center justify-center rounded-xl border border-black/10 shadow-2xl transition-all duration-700 hover:shadow-3xl aspect-video z-[45]" 
+            className="group relative overflow-hidden w-full bg-white flex items-center justify-center rounded-xl border border-black/10 shadow-2xl transition-all duration-700 hover:shadow-3xl z-[45]" 
             style={{ maxWidth: '900px' }}
             onTouchStart={handleTouchStart}
             onTouchMove={handleTouchMove}
@@ -70,10 +70,13 @@ export function ProjectCarousel({ images, title }: ProjectCarouselProps) {
                 priority={idx === 0}
                 src={imgSrc} 
                 alt={`${title} screenshot ${idx + 1}`} 
-                fill
+                width={1920}
+                height={1080}
                 sizes="(max-width: 768px) 100vw, 900px"
-                className={`object-cover opacity-100 transition-opacity duration-700 ease-in-out ${
-                  idx === activeIndex ? "opacity-100 z-10" : "opacity-0 z-0"
+                className={`transition-opacity duration-700 ease-in-out ${
+                  idx === activeIndex
+                    ? "relative z-10 opacity-100 w-full h-auto block"
+                    : "absolute inset-0 z-0 opacity-0 w-full h-full object-contain pointer-events-none"
                 }`} 
               />
             ))}
@@ -108,15 +111,16 @@ export function ProjectCarousel({ images, title }: ProjectCarouselProps) {
       <div className="md:hidden flex flex-col w-[100vw] relative left-1/2 -ml-[50vw] !pb-0 !pt-2">
         <div className="flex overflow-x-auto snap-x snap-mandatory gap-4 px-6 !pb-2 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
           {images.map((imgSrc, idx) => (
-            <div key={idx} className="snap-center shrink-0 w-[85vw] aspect-video relative flex flex-col rounded-xl overflow-hidden border border-black/10 shadow-xl bg-white z-[45]">
+            <div key={idx} className="snap-center self-center shrink-0 w-[85vw] relative flex flex-col rounded-xl overflow-hidden border border-black/10 shadow-xl bg-white z-[45]">
               {/* Image Content */}
               <Image 
                 priority={idx === 0}
                 src={imgSrc} 
                 alt={`${title} screenshot ${idx + 1}`} 
-                fill
+                width={1920}
+                height={1080}
                 sizes="85vw"
-                className="object-cover" 
+                className="w-full h-auto block" 
               />
             </div>
           ))}
