@@ -61,9 +61,13 @@ export function FeaturesGrid({ featuresT }: FeaturesGridProps) {
           </h2>
         </FadeIn>
 
-        <div className="grid gap-6 sm:gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="flex sm:grid overflow-x-auto sm:overflow-visible snap-x snap-mandatory sm:snap-none scroll-pl-6 gap-4 sm:gap-8 sm:grid-cols-2 lg:grid-cols-4 -mx-6 px-6 sm:mx-0 sm:px-0 pb-2 sm:pb-0 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
           {features.map((feature, index) => (
-            <FadeIn key={feature.title} delay={index * 0.1}>
+            <FadeIn
+              key={feature.title}
+              delay={index * 0.1}
+              className="shrink-0 w-[78vw] sm:w-auto sm:shrink snap-start"
+            >
               <div
                 className="group h-full border border-border bg-card/10 backdrop-blur-[2px] p-6 lg:p-8 transition-all md:hover:bg-card/20 md:hover:border-primary/30"
               >

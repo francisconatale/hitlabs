@@ -8,15 +8,17 @@ interface FadeInProps {
   delay?: number
   duration?: number
   yOffset?: number
+  className?: string
 }
 
-export function FadeIn({ children, delay = 0, duration = 0.6, yOffset = 30 }: FadeInProps) {
+export function FadeIn({ children, delay = 0, duration = 0.6, yOffset = 30, className }: FadeInProps) {
   return (
     <motion.div
       initial={{ opacity: 0, y: yOffset }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration, delay }}
+      className={className}
     >
       {children}
     </motion.div>
