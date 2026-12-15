@@ -73,11 +73,11 @@ export function EditorialWorksList({
                  />
               </motion.div>
 
-              <div className="mt-4 flex flex-col justify-between items-start border-t border-black/10 pt-4 gap-4">
+              <div className="mt-4 flex flex-col justify-between items-start border-t border-border pt-4 gap-4">
                 <div className="text-xs uppercase tracking-widest font-bold opacity-80 flex flex-wrap gap-x-4 gap-y-2">
                   {p.services.split(' • ').map(s => <div key={s}>{s}</div>)}
                 </div>
-                <Link href={p.href} className="text-xs uppercase tracking-widest border-b border-foreground md:hover:opacity-50 tap-surface focus-ring transition-opacity flex items-center gap-2">
+                <Link href={p.href} className="touch-target text-xs uppercase tracking-widest border-b border-foreground md:hover:opacity-50 tap-surface focus-ring transition-opacity inline-flex items-center gap-2">
                   {viewAllText || "Explore Case Study"} <ArrowRight className="w-3 h-3" />
                 </Link>
               </div>

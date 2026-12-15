@@ -24,7 +24,7 @@ export function SocialProof({ socialT }: SocialProofProps) {
         <div className="flex-1 h-px bg-border" />
       </div>
 
-      <div className="grid grid-cols-2 gap-6 sm:gap-8 md:grid-cols-3 max-w-6xl mx-auto">
+      <div className="grid grid-cols-1 gap-8 sm:grid-cols-3 max-w-6xl mx-auto">
         {metrics.map((metric, i) => (
           <motion.div
             key={metric.label}

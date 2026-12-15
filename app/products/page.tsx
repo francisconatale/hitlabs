@@ -57,7 +57,7 @@ export default async function ProductsPage() {
     const t = getTranslation(locale)
 
     return (
-        <main className="min-h-screen bg-[#f8f9fa] pt-16 relative overflow-hidden">
+        <main className="min-h-screen bg-background pt-16 relative overflow-hidden">
             <div
                 className="fixed inset-0 pointer-events-none opacity-30 z-40"
                 style={{

@@ -57,7 +57,7 @@ export function Hero({ heroT }: HeroProps) {
               className="font-bold uppercase tracking-tighter text-primary"
               style={{
                 fontSize: "clamp(42px, 6.5vw, 96px)",
-                lineHeight: 0.9,
+                lineHeight: 0.95,
               }}
             >
               {heroT.headlineMain}<br />
@@ -77,7 +77,7 @@ export function Hero({ heroT }: HeroProps) {
             <div>
               <Link
                 href="/contact"
-                className="group inline-flex w-full sm:w-auto justify-center items-center gap-4 bg-primary text-primary-foreground px-8 py-4 uppercase font-bold hover:opacity-90 transition-opacity pointer-events-auto shadow-lg shadow-primary/20"
+                className="group inline-flex w-full sm:w-auto justify-center items-center gap-4 bg-primary text-primary-foreground px-8 py-4 uppercase font-bold md:hover:opacity-90 tap-press focus-ring transition-opacity pointer-events-auto shadow-lg shadow-primary/20"
                 style={{ fontSize: 12, letterSpacing: "0.1em" }}
               >
                 {heroT.ctaPrimary}

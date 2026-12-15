@@ -65,7 +65,7 @@ export function FeaturesGrid({ featuresT }: FeaturesGridProps) {
           {features.map((feature, index) => (
             <FadeIn key={feature.title} delay={index * 0.1}>
               <div
-                className="group h-full border border-border bg-card/10 backdrop-blur-[2px] p-6 lg:p-8 transition-all hover:bg-card/20 hover:border-primary/30"
+                className="group h-full border border-border bg-card/10 backdrop-blur-[2px] p-6 lg:p-8 transition-all md:hover:bg-card/20 md:hover:border-primary/30"
               >
                 <span className="font-[family-name:var(--font-display)] text-5xl text-primary/10 block mb-4 group-hover:text-primary/20 transition-colors">{feature.num}</span>
                 <div className="mb-6 inline-flex h-12 w-12 items-center justify-center border border-primary/10 text-primary">

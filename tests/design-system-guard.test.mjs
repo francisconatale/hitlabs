@@ -58,11 +58,16 @@ describe("Design System Guard", () => {
     }
   });
 
-  it("forbids hardcoded Tailwind palette classes outside semantic tokens", () => {
+  it("forbids hardcoded Tailwind palette classes, hex utilities, and black/white classes outside semantic tokens", () => {
     const paletteRegex =
       /\b(bg|text|border|ring|divide)-(gray|slate|zinc|neutral|stone|red|green|emerald|blue|sky|indigo|amber|yellow|orange)-[0-9]{2,3}\b/;
+    const hexAndLiteralRegex =
+      /\b(bg|text|border|ring)-\[#|\b(bg-white|text-black|border-black)\b/;
     const offenders = uiFiles
-      .filter((f) => paletteRegex.test(fs.readFileSync(f, "utf8")))
+      .filter((f) => {
+        const content = fs.readFileSync(f, "utf8");
+        return paletteRegex.test(content) || hexAndLiteralRegex.test(content);
+      })
       .map((f) => path.relative(ROOT, f));
     assert.deepEqual(offenders, []);
   });

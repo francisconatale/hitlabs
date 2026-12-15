@@ -31,7 +31,7 @@ export function FinalCTA({ finalT }: FinalCTAProps) {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <h2 className="font-[family-name:var(--font-display)] text-5xl sm:text-6xl md:text-8xl lg:text-9xl text-primary tracking-tighter leading-none px-4">
+          <h2 className="font-[family-name:var(--font-display)] text-4xl sm:text-6xl md:text-8xl lg:text-9xl text-primary tracking-tighter leading-none px-4">
             {finalT.headline}
           </h2>
           <p className="mt-8 max-w-xl mx-auto text-sm md:text-base text-muted-foreground leading-relaxed tracking-wide px-4">
@@ -46,16 +46,16 @@ export function FinalCTA({ finalT }: FinalCTAProps) {
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.3 }}
         >
-          <Link href="/contact">
+          <Link href="/contact" className="w-full sm:w-auto">
             <Button
               size="lg"
-              className="border-2 border-primary bg-primary text-primary-foreground hover:bg-transparent hover:text-primary text-xs font-bold uppercase tracking-widest px-12 py-7 h-auto transition-all"
+              className="w-full sm:w-auto border-2 border-primary bg-primary text-primary-foreground md:hover:bg-transparent md:hover:text-primary tap-press focus-ring text-xs font-bold uppercase tracking-widest px-8 sm:px-12 py-6 sm:py-7 h-auto transition-all"
             >
               {finalT.cta}
               <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
           </Link>
-          <p className="text-[10px] text-muted-foreground uppercase tracking-widest mt-4">
+          <p className="text-xs text-muted-foreground uppercase tracking-widest mt-4">
             {finalT.noCreditCard}
           </p>
         </motion.div>

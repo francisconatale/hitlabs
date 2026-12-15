@@ -71,7 +71,8 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
 
         <button
           onClick={() => setIsOpen(true)}
-          className={`pointer-events-auto text-foreground hover:text-primary transition-all duration-300 focus:outline-none ${isScrolled ? "p-1" : "p-2"}`}
+          aria-label="Open menu"
+          className={`pointer-events-auto touch-target flex items-center justify-center rounded-md text-foreground md:hover:text-primary tap-press focus-ring transition-all duration-300 ${isScrolled ? "p-1" : "p-2"}`}
         >
           <Menu className={`transition-all duration-300 ${isScrolled ? "w-6 h-6" : "w-8 h-8"}`} strokeWidth={1.5} />
         </button>
@@ -97,7 +98,8 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
           <div className="p-6 md:p-8 flex items-center justify-end">
             <button
               onClick={() => setIsOpen(false)}
-              className="p-2 text-foreground hover:text-primary transition-colors duration-300 focus:outline-none"
+              aria-label="Close menu"
+              className="touch-target flex items-center justify-center rounded-md p-2 text-foreground md:hover:text-primary tap-press focus-ring transition-colors duration-300"
             >
               <X className="w-10 h-10" strokeWidth={1.5} />
             </button>
