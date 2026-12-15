@@ -34,7 +34,14 @@ export function EditorialWorksList({
   return (
     <div className="w-full bg-transparent text-foreground">
       <div className="pt-20 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
-
+        <div className="mb-12 md:mb-16 border-b border-border pb-6">
+          <p className="text-xs font-mono uppercase tracking-widest opacity-50 mb-2">
+            {subtitle}
+          </p>
+          <h1 className="font-[family-name:var(--font-display)] text-4xl md:text-6xl tracking-tighter uppercase leading-none text-foreground">
+            {title}
+          </h1>
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
           {projects.map((p, idx) => (

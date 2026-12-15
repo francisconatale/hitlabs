@@ -6,28 +6,28 @@ import { getServerLocale } from "@/lib/i18n-server"
 import { getTranslation } from "@/lib/i18n"
 import { notFound } from "next/navigation"
 
-// Mock database
+// Products & case studies data
 const productsData: Record<string, CaseStudyData> = {
   "kioskito": {
     title: "Kioskito",
     features: [
       {
-        title: "backend robusto",
-        description: "Infraestructura escalable y segura para manejar cientos de transacciones y control de stock en tiempo real."
+        title: "Punto de venta",
+        description: "Interfaz diseñada para cobrar rápido y reducir errores en caja."
       },
       {
-        title: "frontend ágil",
-        description: "Interfaz diseñada para la velocidad. Punto de venta amigable que reduce la fricción y el tiempo de cobro."
+        title: "Control de stock en tiempo real",
+        description: "Infraestructura para manejar cientos de transacciones y stock actualizado."
       },
       {
-        title: "branding",
-        description: "Identidad visual que transmite confianza y modernidad, alejándose de los sistemas de gestión tradicionales y aburridos."
+        title: "Módulo de delivery",
+        description: "Gestión de pedidos a domicilio sin comisiones de terceros."
       }
     ],
     location: "Córdoba, Argentina",
     descriptionParagraphs: [
-      "Gestiona tu negocio sin complicaciones. Kioskito es un sistema integral de Punto de Venta y gestión administrativa diseñado para comercios. Administrá ventas y productos en un entorno claro y amigable.",
-      "Kioskito nace para resolver problemas de manera simple, rápida y confiable, transformando el desorden en crecimiento, un negocio a la vez."
+      "Kioskito es un sistema de Punto de Venta y gestión administrativa diseñado para comercios que necesitan ordenar sus ventas, stock y caja diaria.",
+      "Centraliza cobros, control de inventario y pedidos de delivery en una interfaz clara, pensada para operar rápido sin depender de planillas ni licencias externas."
     ],
     logoUrl: "https://kioskito-web.vercel.app/kioskito-original.png",
     screenshotUrl: "/kioskito-landing/landing_1.png",
@@ -44,22 +44,22 @@ const productsData: Record<string, CaseStudyData> = {
     title: "Agropilot",
     features: [
       {
-        title: "diseño orientado a conversión",
-        description: "Arquitectura de la información pensada para guiar al productor agrícola desde el problema hasta el contacto directo, maximizando la generación de leads."
+        title: "Arquitectura orientada a consulta",
+        description: "Estructura pensada para guiar al productor agrícola desde el problema hasta el contacto directo."
       },
       {
-        title: "identidad visual y UI",
-        description: "Desarrollo de una interfaz limpia y moderna que transmite la alta tecnología y precisión del producto, destacando visualmente la propuesta de valor."
+        title: "Identidad visual y UI",
+        description: "Interfaz clara que comunica la precisión técnica del producto."
       },
       {
-        title: "rendimiento y accesibilidad",
-        description: "Implementación optimizada para tiempos de carga ultrarrápidos, asegurando una navegación fluida incluso desde dispositivos móviles en zonas rurales con conectividad limitada."
+        title: "Carga liviana para zonas rurales",
+        description: "Optimizada para navegar desde el celular incluso con conectividad limitada."
       }
     ],
     location: "Argentina",
     descriptionParagraphs: [
-      "Para el lanzamiento de Agropilot, desarrollamos una presencia digital estratégica enfocada en comunicar de manera simple y directa un producto de alta complejidad tecnológica.",
-      "El proyecto se centró en estructurar la información para resolver objeciones comunes del sector agrícola, acompañando esto con un diseño que inspira confianza, rendimiento técnico impecable y flujos optimizados hacia la conversión."
+      "Para el lanzamiento de Agropilot desarrollamos una web enfocada en explicar de forma directa un producto de agricultura de precisión.",
+      "El sitio ordena la información técnica para responder dudas frecuentes del productor y facilitar el contacto comercial desde dispositivos móviles en el campo."
     ],
     logoUrl: "https://agropilot.vercel.app/logo.svg",
     screenshotUrl: "/agropilot-landing/agropilot-landing-1.png",
@@ -70,55 +70,30 @@ const productsData: Record<string, CaseStudyData> = {
     ],
     websiteUrl: "https://agropilot.vercel.app"
   },
-  "inner-echo": {
-    title: "Inner Echo",
-    features: [
-      {
-        title: "brand strategy",
-        description: "Reimaginamos la creación de marcas como un proceso de escucha interna, conectando valores y narrativas."
-      },
-      {
-        title: "verbal identity",
-        description: "Desarrollo de un tono de voz único que permite a la marca comunicarse con claridad y sugestión."
-      },
-      {
-        title: "visual system",
-        description: "Diseño de un sistema visual flexible que deja espacio para que la marca crezca y evolucione hacia el futuro."
-      }
-    ],
-    location: "Rotterdam, Netherlands",
-    descriptionParagraphs: [
-      "Inner Echo reimagines brand creation as a process of internal listening—where values, contradictions, and untold narratives shape a resonant identity.",
-      "The work blurs the boundary between clarity and suggestion, leaving room for brands to grow into their future selves."
-    ],
-    logoUrl: "https://images.unsplash.com/photo-1558304970-abd589baebe5?auto=format&fit=crop&q=80&w=800",
-    screenshotUrl: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=1200",
-    websiteUrl: "https://example.com"
-  },
   "federicokaenel": {
     title: "Federico Kaenel",
     features: [
       {
-        title: "frontend ultrarrápido",
-        description: "Desarrollo de una interfaz ágil y moderna. Optimizada para tiempos de carga mínimos y una experiencia de usuario fluida."
+        title: "Sitio web corporativo",
+        description: "Interfaz limpia y directa para presentar servicios de ingeniería."
       },
       {
-        title: "seo técnico y semántico",
-        description: "Arquitectura web estructurada con los más altos estándares de posicionamiento. Implementación de Schema.org y Core Web Vitals para asegurar visibilidad orgánica."
+        title: "SEO técnico y semántico",
+        description: "Estructura con Schema.org y buenas prácticas de indexación para visibilidad orgánica."
       },
       {
-        title: "copywriting B2B",
-        description: "Mensajes claros y persuasivos orientados a la conversión, diseñados específicamente para el sector de la ingeniería industrial."
+        title: "Copywriting B2B",
+        description: "Mensajes claros diseñados para el sector de ingeniería industrial."
       },
       {
-        title: "branding y UI",
-        description: "Identidad visual que transmite precisión, confianza y solidez técnica, reflejando la calidad de los servicios estructurales ofrecidos."
+        title: "Branding y UI",
+        description: "Identidad visual sobria acorde a servicios de estructuras metálicas."
       }
     ],
     location: "Argentina",
     descriptionParagraphs: [
-      "Una presencia digital estratégica para el sector industrial. El sitio de Federico Kaenel funciona como una landing page de alto rendimiento diseñada para una firma de ingeniería y estructuras metálicas.",
-      "El proyecto nace con el objetivo de establecer un canal de contacto profesional y confiable. A través de un diseño minimalista, copys directos y un sólido trabajo de optimización en motores de búsqueda, la web transforma la complejidad técnica de la ingeniería en soluciones accesibles para los clientes."
+      "Sitio web diseñado para una firma de ingeniería y estructuras metálicas que necesitaba un canal de contacto profesional.",
+      "Con un diseño sobrio, textos directos y estructura optimizada para buscadores, la web presenta los servicios técnicos de manera clara para clientes industriales."
     ],
     logoUrl: "https://federicokaenel.vercel.app/icon0.svg",
     screenshotUrl: "/federico-landing/federicokanael_1.png",
@@ -133,26 +108,26 @@ const productsData: Record<string, CaseStudyData> = {
     title: "Bien Hecho",
     features: [
       {
-        title: "mobile-first UX/UI",
-        description: "Diseño de interfaz centrado en el usuario móvil. Flujos de trabajo sin fricción para crear presupuestos en la calle, con conexión intermitente."
+        title: "Diseño mobile-first",
+        description: "Flujos pensados para armar presupuestos en la calle desde el celular."
       },
       {
-        title: "arquitectura de software",
-        description: "Desarrollo de un sistema robusto y escalable para la generación dinámica de PDFs, gestión de plantillas por oficios y envío instantáneo por WhatsApp."
+        title: "Generación de PDF",
+        description: "Plantillas por oficio con cálculo automático y descarga inmediata."
       },
       {
-        title: "brand identity",
-        description: "Creación de una identidad visual que transmite profesionalismo y confianza, elevando la imagen de los trabajadores independientes frente a sus clientes."
+        title: "Envío por WhatsApp",
+        description: "Compartí el presupuesto con el cliente en un toque."
       },
       {
-        title: "rendimiento",
-        description: "Optimización extrema para asegurar tiempos de carga casi nulos, fundamental para el usuario que necesita resolver tareas operativas en segundos."
+        title: "Identidad de marca",
+        description: "Presentación prolija para trabajadores independientes."
       }
     ],
     location: "Argentina",
     descriptionParagraphs: [
-      "Bien Hecho es una aplicación web (SaaS) diseñada para que los profesionales de oficios gestionen y facturen sus trabajos de forma simple y rápida desde su celular.",
-      "El proyecto abarcó desde la conceptualización y el diseño de la marca, hasta el desarrollo full-stack. La solución reemplaza la informalidad del papel y los mensajes sueltos por un sistema de cotizaciones en PDF, ayudando a los trabajadores a proyectar mayor profesionalismo y no perder ventas."
+      "Bien Hecho es una aplicación web para que trabajadores de oficios armen y envíen presupuestos desde el celular.",
+      "Reemplaza los mensajes sueltos y planillas por cotizaciones en PDF listas para compartir por WhatsApp, ayudando a presentar cada trabajo de forma ordenada."
     ],
     logoUrl: "https://bienhecho.vercel.app/icon.svg",
     screenshotUrl: "/bienhecho-landing/bienhecho_1.png",
