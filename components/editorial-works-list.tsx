@@ -32,15 +32,15 @@ export function EditorialWorksList({
   viewAllText,
 }: EditorialWorksListProps) {
   return (
-    <div className="w-full bg-transparent text-[#111]">
-      <div className="pt-20 pb-24 px-6 md:px-12 max-w-[1600px] mx-auto">
+    <div className="w-full bg-transparent text-foreground">
+      <div className="pt-20 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
 
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16">
           {projects.map((p, idx) => (
             <div key={p.id} className="flex flex-col">
               <div className="flex flex-col justify-between items-start mb-4">
-                <div className="text-[10px] font-mono uppercase tracking-widest opacity-50 mb-2">
+                <div className="text-xs font-mono uppercase tracking-widest opacity-50 mb-2">
                   {p.year} — {p.subtitle}
                 </div>
                 <h2 className="font-[family-name:var(--font-display)] text-2xl md:text-3xl tracking-tighter uppercase leading-[0.9] opacity-90">
@@ -50,7 +50,7 @@ export function EditorialWorksList({
 
               {/* Premium Screenshot */}
               <motion.div 
-                className="w-full aspect-[4/3] bg-[#ececec] overflow-hidden flex items-center justify-center relative shadow-sm rounded-lg z-[45]"
+                className="w-full aspect-[4/3] bg-muted overflow-hidden flex items-center justify-center relative shadow-sm rounded-lg z-[45]"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-50px" }}
@@ -67,10 +67,10 @@ export function EditorialWorksList({
               </motion.div>
 
               <div className="mt-4 flex flex-col justify-between items-start border-t border-black/10 pt-4 gap-4">
-                <div className="text-[10px] uppercase tracking-[0.2em] font-bold opacity-80 flex flex-wrap gap-x-4 gap-y-2">
+                <div className="text-xs uppercase tracking-widest font-bold opacity-80 flex flex-wrap gap-x-4 gap-y-2">
                   {p.services.split(' • ').map(s => <div key={s}>{s}</div>)}
                 </div>
-                <Link href={p.href} className="text-[10px] uppercase tracking-widest border-b border-black hover:opacity-50 transition-opacity flex items-center gap-2">
+                <Link href={p.href} className="text-xs uppercase tracking-widest border-b border-foreground md:hover:opacity-50 tap-surface focus-ring transition-opacity flex items-center gap-2">
                   {viewAllText || "Explore Case Study"} <ArrowRight className="w-3 h-3" />
                 </Link>
               </div>

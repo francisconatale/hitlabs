@@ -132,7 +132,7 @@ export function ContactForm({ contactT }: ContactFormProps) {
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
                             exit={{ opacity: 0 }}
-                            className="flex items-center gap-3 p-4 bg-green-500/10 border border-green-500/20 text-green-500"
+                            className="flex items-center gap-3 p-4 bg-primary/10 border border-primary/20 text-primary"
                         >
                             <CheckCircle2 className="h-5 w-5" />
                             <span className="text-xs font-bold uppercase tracking-widest">{contactT.form.success}</span>
@@ -143,7 +143,7 @@ export function ContactForm({ contactT }: ContactFormProps) {
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
                             exit={{ opacity: 0 }}
-                            className="flex items-center gap-3 p-4 bg-red-500/10 border border-red-500/20 text-red-500"
+                            className="flex items-center gap-3 p-4 bg-destructive/10 border border-destructive/20 text-destructive"
                         >
                             <AlertCircle className="h-5 w-5" />
                             <span className="text-xs font-bold uppercase tracking-widest">{contactT.form.error}</span>

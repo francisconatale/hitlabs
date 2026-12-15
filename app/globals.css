@@ -128,4 +128,74 @@
     letter-spacing: -0.03em;
     line-height: 1.2;
   }
+
+  a,
+  button,
+  [role="button"] {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+:root {
+  --touch-target: 44px;
+  --control-height: 48px;
+  --press-duration: 150ms;
+  --press-scale: 0.96;
+  --ease-spring: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --tap-surface: color-mix(in srgb, var(--foreground) 8%, transparent);
+  --hover-surface: color-mix(in srgb, var(--foreground) 5%, transparent);
+  --focus-ring-color: color-mix(in srgb, var(--ring) 40%, transparent);
+}
+
+@utility surface-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+}
+
+@utility surface-section {
+  background-color: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+@utility tap-surface {
+  transition-property: background-color, border-color, color;
+  transition-duration: var(--press-duration);
+  transition-timing-function: ease-out;
+  &:active:not(:disabled),
+  &[data-pressed]:not(:disabled) {
+    background-color: var(--tap-surface);
+  }
+}
+
+@utility hover-surface {
+  &:hover:not(:disabled),
+  &[data-hovered]:not(:disabled) {
+    background-color: var(--hover-surface);
+  }
+}
+
+@utility tap-press {
+  transition-property: transform;
+  transition-duration: var(--press-duration);
+  transition-timing-function: var(--ease-spring);
+  &:active:not(:disabled),
+  &[data-pressed]:not(:disabled) {
+    transform: scale(var(--press-scale));
+  }
+}
+
+@utility focus-ring {
+  &:focus-visible,
+  &[data-focus-visible] {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--focus-ring-color);
+  }
+}
+
+@utility touch-target {
+  min-width: var(--touch-target);
+  min-height: var(--touch-target);
 }

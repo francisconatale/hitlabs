@@ -18,7 +18,7 @@ export default function CaseUseProject({ data, t }: { data: CaseStudyData, t: an
               <div className="project-details-content-wrapper">
                 
                 <div className="project-details-info-wrapper">
-                  <h1 style={{ color: '#000', fontSize: '4rem', lineHeight: '1' }}>{data.title}</h1>
+                  <h1 className="text-foreground text-6xl leading-none">{data.title}</h1>
                   <div className="project-details-info-block">
                     <div className="project-short-description-block">
                       <div className="paragraph-l-regular">

@@ -53,7 +53,7 @@ export function ProjectCarousel({ images, title }: ProjectCarouselProps) {
           {images.length > 1 && (
             <button 
               onClick={prevImage}
-              className="shrink-0 bg-white hover:bg-gray-50 text-black p-3 rounded-full shadow-sm border border-black/10 transition-all duration-300 hover:scale-110"
+              className="shrink-0 touch-target flex items-center justify-center bg-background md:hover-surface text-foreground p-3 rounded-full shadow-sm border border-border tap-press focus-ring"
               aria-label="Previous image"
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m15 18-6-6 6-6"/></svg>
@@ -61,8 +61,7 @@ export function ProjectCarousel({ images, title }: ProjectCarouselProps) {
           )}
 
           <div 
-            className="group relative overflow-hidden w-full bg-white flex items-center justify-center rounded-xl border border-black/10 shadow-2xl transition-all duration-700 hover:shadow-3xl z-[45]" 
-            style={{ maxWidth: '900px' }}
+            className="group relative overflow-hidden w-full max-w-4xl surface-card flex items-center justify-center shadow-2xl transition-shadow duration-700 z-[45]" 
             onTouchStart={handleTouchStart}
             onTouchMove={handleTouchMove}
             onTouchEnd={handleTouchEnd}
@@ -90,7 +89,7 @@ export function ProjectCarousel({ images, title }: ProjectCarouselProps) {
           {images.length > 1 && (
             <button 
               onClick={nextImage}
-              className="shrink-0 bg-white hover:bg-gray-50 text-black p-3 rounded-full shadow-sm border border-black/10 transition-all duration-300 hover:scale-110"
+              className="shrink-0 touch-target flex items-center justify-center bg-background md:hover-surface text-foreground p-3 rounded-full shadow-sm border border-border tap-press focus-ring"
               aria-label="Next image"
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m9 18 6-6-6-6"/></svg>
@@ -104,7 +103,7 @@ export function ProjectCarousel({ images, title }: ProjectCarouselProps) {
               <button
                 key={idx}
                 onClick={() => setActiveIndex(idx)}
-                className={`w-2 h-2 rounded-full transition-all duration-300 ${idx === activeIndex ? 'bg-primary scale-125' : 'bg-black/20 hover:bg-black/40'}`}
+                className={`w-2 h-2 rounded-full transition-all duration-300 focus-ring ${idx === activeIndex ? 'bg-primary scale-125' : 'bg-foreground/20 md:hover:bg-foreground/40'}`}
                 aria-label={`Go to image ${idx + 1}`}
               />
             ))}
@@ -116,7 +115,7 @@ export function ProjectCarousel({ images, title }: ProjectCarouselProps) {
       <div className="md:hidden flex flex-col w-[100vw] relative left-1/2 -ml-[50vw] !pb-0 !pt-2">
         <div className="flex overflow-x-auto snap-x snap-mandatory gap-4 px-6 !pb-2 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
           {images.map((imgSrc, idx) => (
-            <div key={idx} className="snap-center self-center shrink-0 w-[85vw] relative flex flex-col rounded-xl overflow-hidden border border-black/10 shadow-xl bg-white z-[45]">
+            <div key={idx} className="snap-center self-center shrink-0 w-[85vw] relative flex flex-col surface-card overflow-hidden shadow-xl z-[45]">
               {/* Image Content */}
               <Image 
                 priority={idx === 0}
