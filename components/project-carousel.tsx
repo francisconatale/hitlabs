@@ -7,6 +7,9 @@ interface ProjectCarouselProps {
   title: string;
 }
 
+const BLUR_DATA_URL =
+  "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iOSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTYiIGhlaWdodD0iOSIgZmlsbD0iI2U1ZTdlYiIvPjwvc3ZnPg==";
+
 export function ProjectCarousel({ images, title }: ProjectCarouselProps) {
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -72,6 +75,8 @@ export function ProjectCarousel({ images, title }: ProjectCarouselProps) {
                 alt={`${title} screenshot ${idx + 1}`} 
                 width={1920}
                 height={1080}
+                placeholder="blur"
+                blurDataURL={BLUR_DATA_URL}
                 sizes="(max-width: 768px) 100vw, 900px"
                 className={`transition-opacity duration-700 ease-in-out ${
                   idx === activeIndex
@@ -119,6 +124,8 @@ export function ProjectCarousel({ images, title }: ProjectCarouselProps) {
                 alt={`${title} screenshot ${idx + 1}`} 
                 width={1920}
                 height={1080}
+                placeholder="blur"
+                blurDataURL={BLUR_DATA_URL}
                 sizes="85vw"
                 className="w-full h-auto block" 
               />

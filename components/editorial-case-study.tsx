@@ -1,5 +1,6 @@
 "use client"
 import React, { useState, useEffect } from "react"
+import Image from "next/image"
 import { ArrowRight } from "lucide-react"
 
 export interface CaseStudyFeature {
@@ -94,11 +95,14 @@ export function EditorialCaseStudy({ data }: EditorialCaseStudyProps) {
             
             <div className="relative w-full h-full overflow-hidden">
               {images.map((imgSrc, idx) => (
-                <img 
+                <Image 
                   key={idx}
                   src={imgSrc} 
                   alt={`${data.title} preview ${idx + 1}`} 
-                  className={`absolute inset-0 w-full h-full object-contain drop-shadow-2xl transition-opacity duration-1000 ease-in-out ${
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 42vw"
+                  priority={idx === 0}
+                  className={`object-contain drop-shadow-2xl transition-opacity duration-1000 ease-in-out ${
                     idx === activeIndex ? "opacity-100 z-10" : "opacity-0 z-0"
                   }`} 
                 />

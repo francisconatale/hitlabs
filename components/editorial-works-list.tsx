@@ -2,6 +2,7 @@
 
 import React from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { motion } from "framer-motion"
 import { ArrowRight } from "lucide-react"
 
@@ -55,10 +56,12 @@ export function EditorialWorksList({
                 viewport={{ once: true, margin: "-50px" }}
                 transition={{ duration: 0.7 }}
               >
-                 <img 
-                   loading={idx < 3 ? "eager" : "lazy"}
+                 <Image 
+                   priority={idx < 3}
                    src={p.images[0]} 
                    alt={p.title} 
+                   width={400}
+                   height={300}
                    className="w-1/2 h-1/2 object-contain mix-blend-multiply transition-transform hover:scale-110 duration-700" 
                  />
               </motion.div>

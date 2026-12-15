@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import { CaseStudyData } from '@/components/editorial-case-study';
 import { ProjectCarousel } from '@/components/project-carousel';
 
@@ -37,7 +38,7 @@ export default function CaseUseProject({ data, t }: { data: CaseStudyData, t: an
                         <div className="paragraph-s-regular text-color-secondary">{t.liveProject}</div>
                         <a href={data.websiteUrl} className="project-link-button w-inline-block" target="_blank" rel="noopener noreferrer">
                           <div>{t.preview}</div>
-                          <img loading="lazy" src="https://cdn.prod.website-files.com/6904c591abb4bd2b6a67271b/6904ca7a4abbe56dfff89525_plus-icon.svg" alt="Plus icon" className="project-link-button-icon" />
+                          <Image src="https://cdn.prod.website-files.com/6904c591abb4bd2b6a67271b/6904ca7a4abbe56dfff89525_plus-icon.svg" alt="Plus icon" width={16} height={16} className="project-link-button-icon" />
                           <div className="project-link-button-bottom-line"></div>
                         </a>
                       </div>
