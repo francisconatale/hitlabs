@@ -11,8 +11,8 @@ export function SocialProof({ socialT }: SocialProofProps) {
 
   const metrics = [
     { value: "10+", label: socialT.metrics.requests },
-    { value: "99.99%", label: socialT.metrics.uptime },
-    { value: "< 30 days", label: socialT.metrics.response },
+    { value: "100%", label: socialT.metrics.developers },
+    { value: socialT.responseValue, label: socialT.metrics.response },
   ]
 
   return (
@@ -20,7 +20,7 @@ export function SocialProof({ socialT }: SocialProofProps) {
       {/* Horizontal line with label */}
       <div className="flex items-center gap-6 mb-12">
         <div className="flex-1 h-px bg-border" />
-        <span className="text-xs tracking-widest text-muted-foreground uppercase">Metrics</span>
+        <span className="text-xs tracking-widest text-muted-foreground uppercase">{socialT.badge}</span>
         <div className="flex-1 h-px bg-border" />
       </div>
 

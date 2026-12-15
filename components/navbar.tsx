@@ -127,7 +127,7 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
                 onClick={() => setIsOpen(false)}
                 className="text-muted-foreground hover:text-foreground font-medium text-sm md:text-base tracking-wide uppercase"
               >
-                Contact
+                {commonT.contact}
               </Link>
               <div className="flex items-center justify-center">
                 <LanguageSwitcher currentLocale={currentLocale} />

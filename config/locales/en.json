@@ -23,7 +23,7 @@
         "badge": "Real solutions for real problems",
         "headlineMain": "Your idea made software,",
         "headlineAccent": "tailored to you and your budget",
-        "subheadline": "We develop customized software designed to solve the specific problem of your business. No inflated costs, no features you don't need: just what matters, done right.",
+        "subheadline": "We build management systems, web platforms, and custom modules for retail and SMBs. You only pay for what your operation needs.",
         "ctaPrimary": "Tell us your idea",
         "ctaSecondary": "See projects",
         "trustedBy": "Building solutions for"
@@ -76,27 +76,29 @@
     },
     "features": {
         "badge": "How we work",
-        "headline": "A process designed so that you trust every step",
+        "headline": "How we take your idea to production",
         "items": {
             "fast": {
-                "title": "Quick start without laps",
-                "description": "From the first talk to the first prototype in days, not months. We know that your time is worth it."
+                "title": "Initial discovery",
+                "description": "We analyze your problem and define a scope that fits your budget."
             },
             "security": {
-                "title": "Full transparency",
-                "description": "We show you the progress in real time. No surprises in the budget or in the times."
+                "title": "Rapid prototype",
+                "description": "You see a first version in days to validate the direction before scaling."
             },
             "global": {
-                "title": "We climb with you",
-                "description": "We build for today without closing your future. Your software can grow as your business grows."
+                "title": "Transparent progress",
+                "description": "Weekly deliveries and a fixed budget, with no surprises along the way."
             },
             "analytics": {
-                "title": "Focus on the real problem",
-                "description": "We do not sell you technology for technology. We understand what you want to solve and we get straight to the point."
+                "title": "Built to scale",
+                "description": "Your software stays ready to add new features as your business grows."
             }
         }
     },
     "socialProof": {
+        "badge": "By the numbers",
+        "responseValue": "< 30 days",
         "metrics": {
             "requests": "Projects delivered",
             "uptime": "Returning customers",
@@ -105,10 +107,10 @@
         }
     },
     "finalCta": {
-        "headline": "Do you have an idea but don't know where to start?",
+        "headline": "Ready to start your project?",
         "subheadline": "Tell us what problem you want to solve and how much you have to invest. We tell you what can be done and how to do it well.",
         "cta": "Let's talk without obligation",
-        "noCreditCard": "Free first consultation"
+        "noCreditCard": "Free 30-min intro call"
     },
     "referidos": {
         "hero": {

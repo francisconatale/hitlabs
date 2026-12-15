@@ -23,7 +23,7 @@
         "badge": "Soluciones reales para problemas reales",
         "headlineMain": "Tu idea hecha software,",
         "headlineAccent": "a tu medida y tu presupuesto",
-        "subheadline": "Desarrollamos software personalizado pensado para resolver el problema específico de tu negocio. Sin costos inflados, sin features que no necesitás: solo lo que importa, bien hecho.",
+        "subheadline": "Construimos sistemas de gestión, plataformas web y módulos a medida para comercios y pymes. Pagás solo por lo que tu operación necesita.",
         "ctaPrimary": "Contanos tu idea",
         "ctaSecondary": "Ver proyectos",
         "trustedBy": "Construyendo soluciones para"
@@ -76,27 +76,29 @@
     },
     "features": {
         "badge": "Cómo trabajamos",
-        "headline": "Un proceso pensado para que confíes en cada paso",
+        "headline": "Cómo pasamos de tu idea a producción",
         "items": {
             "fast": {
-                "title": "Arranque rápido y sin vueltas",
-                "description": "Desde la primera charla hasta el primer prototipo en días, no en meses. Sabemos que tu tiempo vale."
+                "title": "Relevamiento inicial",
+                "description": "Analizamos tu problema y definimos un alcance acorde a tu presupuesto."
             },
             "security": {
-                "title": "Transparencia total",
-                "description": "Te mostramos el avance en tiempo real. Sin sorpresas en el presupuesto ni en los tiempos."
+                "title": "Prototipo rápido",
+                "description": "Ves una primera versión en días para validar el rumbo antes de escalar."
             },
             "global": {
-                "title": "Escalamos con vos",
-                "description": "Construimos para hoy sin cerrarte el futuro. Tu software puede crecer a medida que crece tu negocio."
+                "title": "Avance transparente",
+                "description": "Entregas semanales y presupuesto cerrado, sin sorpresas en el camino."
             },
             "analytics": {
-                "title": "Foco en el problema real",
-                "description": "No te vendemos tecnología por tecnología. Entendemos qué querés resolver y vamos directo al punto."
+                "title": "Crecimiento a medida",
+                "description": "Tu software queda listo para sumar nuevas funciones cuando tu negocio crezca."
             }
         }
     },
     "socialProof": {
+        "badge": "En números",
+        "responseValue": "< 30 días",
         "metrics": {
             "requests": "Proyectos entregados",
             "uptime": "Clientes que volvieron",
@@ -105,10 +107,10 @@
         }
     },
     "finalCta": {
-        "headline": "¿Tenés una idea pero no sabés por dónde arrancar?",
+        "headline": "¿Arrancamos tu proyecto?",
         "subheadline": "Contanos qué problema querés resolver y cuánto tenés para invertir. Nosotros te decimos qué se puede hacer y cómo hacerlo bien.",
         "cta": "Hablemos sin compromiso",
-        "noCreditCard": "Primera consulta gratis"
+        "noCreditCard": "Primera reunión de 30 min sin costo"
     },
     "referidos": {
         "hero": {

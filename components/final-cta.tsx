@@ -31,7 +31,6 @@ export function FinalCTA({ finalT }: FinalCTAProps) {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <div className="text-[10px] tracking-[0.3em] text-primary/60 uppercase mb-6">— JOIN THE NETWORK</div>
           <h2 className="font-[family-name:var(--font-display)] text-5xl sm:text-6xl md:text-8xl lg:text-9xl text-primary tracking-tighter leading-none px-4">
             {finalT.headline}
           </h2>
