@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useEffect } from "react"
+import { useEffect, useRef } from "react"
 import Link from "next/link"
 import { LanguageSwitcher } from "./language-switcher"
 import { TranslationDict, Locale } from "@/lib/i18n"
@@ -11,28 +11,58 @@ interface NavbarProps {
   currentLocale: Locale
 }
 
+const SHRINK_DISTANCE = 140
+
 export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
-  const [isScrolled, setIsScrolled] = useState(false)
+  const headerRef = useRef<HTMLElement>(null)
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 40)
+    const header = headerRef.current
+    if (!header) return
+
+    let frameId = 0
+
+    const applyProgress = () => {
+      frameId = 0
+      const progress = Math.min(Math.max(window.scrollY / SHRINK_DISTANCE, 0), 1)
+      header.style.setProperty("--nav-progress", progress.toFixed(3))
+      header.dataset.scrolled = progress > 0.05 ? "true" : "false"
     }
+
+    const handleScroll = () => {
+      if (!frameId) {
+        frameId = window.requestAnimationFrame(applyProgress)
+      }
+    }
+
+    applyProgress()
     window.addEventListener("scroll", handleScroll, { passive: true })
-    handleScroll()
-    return () => window.removeEventListener("scroll", handleScroll)
+    return () => {
+      window.removeEventListener("scroll", handleScroll)
+      if (frameId) window.cancelAnimationFrame(frameId)
+    }
   }, [])
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-background/85 backdrop-blur-md border-b border-border/60 py-3"
-          : "bg-gradient-to-b from-background/85 via-background/45 to-transparent py-4 md:py-5"
-      }`}
+      ref={headerRef}
+      data-scrolled="false"
+      style={
+        {
+          "--nav-progress": 0,
+          paddingBlock: "calc(1.25rem - var(--nav-progress) * 0.875rem)",
+          backgroundColor:
+            "color-mix(in srgb, var(--background) calc(var(--nav-progress) * 88%), transparent)",
+          borderBottomColor:
+            "color-mix(in srgb, var(--border) calc(var(--nav-progress) * 65%), transparent)",
+          backdropFilter: "blur(calc(var(--nav-progress) * 12px))",
+          WebkitBackdropFilter: "blur(calc(var(--nav-progress) * 12px))",
+        } as React.CSSProperties
+      }
+      className="fixed top-0 left-0 right-0 z-50 border-b border-transparent transition-[box-shadow] duration-200 will-change-[backdrop-filter,background-color,padding]"
     >
       <div className="w-full max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-2 md:grid-cols-3 items-center">
-        {/* Left: Brand logo */}
+        {/* Left: Brand logo scales smoothly down on scroll */}
         <div className="justify-self-start">
           <Link
             href="/"
@@ -41,8 +71,9 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
           >
             <span
               aria-hidden="true"
-              className="block w-28 md:w-36 aspect-[3/2] bg-primary"
+              className="block aspect-[3/2] bg-primary"
               style={{
+                height: "calc(4.75rem - var(--nav-progress) * 2rem)",
                 maskImage: "url('/sangrepura-bold.png')",
                 WebkitMaskImage: "url('/sangrepura-bold.png')",
                 maskSize: "contain",
@@ -59,11 +90,14 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
         {/* Center: Subtle text links */}
         <nav
           aria-label="Primary"
-          className="hidden md:flex items-center justify-self-center gap-8 text-sm md:text-base font-medium tracking-tight text-foreground/75"
+          style={{
+            transform: "scale(calc(1 - var(--nav-progress) * 0.06))",
+          }}
+          className="hidden md:flex items-center justify-self-center gap-8 text-sm md:text-base font-medium tracking-tight text-foreground/75 origin-center will-change-transform"
         >
           <a
             href="#"
-            className="touch-target inline-flex items-center text-foreground underline underline-offset-4 decoration-foreground/60 md:hover:text-primary md:hover:decoration-primary tap-surface focus-ring rounded-sm transition-colors"
+            className="link-editorial decoration-foreground/60 rounded-sm"
           >
             {navT.home}
           </a>
@@ -82,10 +116,15 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
         </nav>
 
         {/* Right: Subtle underlined contact link + language switcher */}
-        <div className="justify-self-end flex items-center gap-5 text-sm md:text-base font-medium tracking-tight">
+        <div
+          style={{
+            transform: "scale(calc(1 - var(--nav-progress) * 0.06))",
+          }}
+          className="justify-self-end flex items-center gap-5 text-sm md:text-base font-medium tracking-tight origin-right will-change-transform"
+        >
           <a
             href="#home-contact"
-            className="touch-target inline-flex items-center text-foreground underline underline-offset-4 decoration-foreground/60 md:hover:text-primary md:hover:decoration-primary tap-surface focus-ring rounded-sm transition-colors"
+            className="link-editorial decoration-foreground/60 rounded-sm"
           >
             {commonT.contact}
           </a>
