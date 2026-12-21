@@ -231,5 +231,110 @@
         "title": "Selected Work",
         "subtitle": "Software & Solutions",
         "explore": "Explore Case Study"
+    },
+    "landing": {
+        "hero": {
+            "studioLocations": "Córdoba · Buenos Aires · Latam",
+            "navWork": "Work",
+            "navMessage": "Send a message",
+            "navCall": "Book a discovery call",
+            "cardTitle": "2026 · Pura Sangre Studio",
+            "cardBody": "We build custom management systems, web platforms and zero-fee delivery.",
+            "cardLink": "View featured case",
+            "introLeft": "Software Studio",
+            "introRight": "Engineering built to fit",
+            "headline": "We understand your problem, we solve it",
+            "subheadline": "Custom software, management systems and web platforms for SMBs and retail. You only pay for what your operation actually needs.",
+            "ctaPrimary": "Tell us your problem",
+            "ctaSecondary": "View projects",
+            "verticalCode": "PS-STUDIO // AR // 31.4201° S, 64.1888° W // CUSTOM-SOFTWARE // ZERO-BLOAT"
+        },
+        "manifesto": {
+            "eyebrow": "The real problem",
+            "centerTitle": "No more broken spreadsheets or bloated off-the-shelf tools.",
+            "paraStart": "Most businesses waste hours forcing their workflow into generic software that charges extra for features they never touch. ",
+            "paraHighlight": "We study how you operate today, design a clear architecture, and build exactly what your business needs",
+            "paraEnd": " without endless license fees or unnecessary complexity.",
+            "paraSecond": "When software fits your operation—not the other way around—your team moves faster and stops losing sales.",
+            "sideTitle": "How we work",
+            "pillars": [
+                { "num": "01", "title": "Fixed scope & budget", "desc": "Clear deliverables from day one, with zero surprises." },
+                { "num": "02", "title": "Prototype in days", "desc": "Validate a working version early before scaling up." },
+                { "num": "03", "title": "Weekly releases", "desc": "Transparent progress and launch in under 30 days." }
+            ]
+        },
+        "servicesHeader": {
+            "eyebrow": "What we build",
+            "headline": "Solutions built to run without friction"
+        },
+        "projectsSection": {
+            "eyebrow": "Live projects",
+            "headline": "Real software running in production",
+            "visit": "Visit project",
+            "featured": "Featured"
+        },
+        "caseStudy": {
+            "eyebrow": "KIOSKITO · FEATURED CASE",
+            "headline": "A point of sale as agile as your business.",
+            "scopeLabel": "SCOPE",
+            "scopeValue": "Point of sale, delivery, inventory",
+            "resultLabel": "IMPACT",
+            "resultValue": "0% order commissions · full control",
+            "cta": "READ THE CASE STUDY",
+            "previewTag": "COMMERCE PLATFORM · 2026",
+            "previewTitle": "Checkout, inventory and orders in real time",
+            "previewMetrics": [
+                { "label": "Direct channel", "value": "No middlemen" },
+                { "label": "Operations", "value": "Stock + Shifts + Delivery" },
+                { "label": "Launch", "value": "< 30 days" }
+            ]
+        },
+        "services": [
+            {
+                "num": "01",
+                "title": "Custom software",
+                "items": ["Discovery", "Architecture", "Development", "Support"]
+            },
+            {
+                "num": "02",
+                "title": "Management systems",
+                "items": ["Stock & sales", "Scheduling", "Finance", "Reporting"]
+            },
+            {
+                "num": "03",
+                "title": "Web platforms",
+                "items": ["UI design", "E-commerce", "B2B landings", "SEO"]
+            },
+            {
+                "num": "04",
+                "title": "Delivery modules",
+                "items": ["Direct channel", "Live tracking", "Driver app", "Zero fees"]
+            },
+            {
+                "num": "05",
+                "title": "Automation",
+                "items": ["Workflows", "Integrations", "WhatsApp", "Live dashboards"]
+            }
+        ],
+        "contact": {
+            "headline": "Let’s build something worth choosing.",
+            "bookCall": "Book a call",
+            "orWrite": "Or write to us",
+            "replyTime": "We reply within 24 hours.",
+            "whoLabel": "Who’s writing?",
+            "whoOptions": ["Founder or owner", "On a product team", "Looking to collaborate"],
+            "introHello": "Hello, I’m",
+            "namePlaceholder": "your name",
+            "introReply": ". Reply to me at",
+            "emailPlaceholder": "your email",
+            "projectPlaceholder": "What you’re building, and when you’d like to launch",
+            "forLabel": "What’s it for? Choose at least one.",
+            "forOptions": ["Custom software", "Management system", "Web platform", "Delivery", "Automation", "Not sure yet"],
+            "privacyNote": "We only use your details to reply to you.",
+            "send": "Send",
+            "sending": "Sending...",
+            "success": "Message sent. We’ll get back to you within 24 hours.",
+            "error": "Could not send message. Please try again or visit /contact."
+        }
     }
 }

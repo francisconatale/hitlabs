@@ -15,7 +15,7 @@ export function LoaderProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     try {
-      if (sessionStorage.getItem('hitlabs_initial_loader_shown') === 'true') {
+      if (sessionStorage.getItem('purasangre_initial_loader_shown') === 'true') {
         setHasLoaded(true);
       }
     } catch (e) {}
@@ -24,7 +24,7 @@ export function LoaderProvider({ children }: { children: React.ReactNode }) {
   const markAsLoaded = () => {
     setHasLoaded(true);
     try {
-      sessionStorage.setItem('hitlabs_initial_loader_shown', 'true');
+      sessionStorage.setItem('purasangre_initial_loader_shown', 'true');
     } catch (e) {}
   };
 

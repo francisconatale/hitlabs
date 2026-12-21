@@ -116,28 +116,28 @@ export function SpiralLoader({ onComplete, className = '' }: SpiralLoaderProps) 
 
   return (
     <div
-      id="hitlabs-spiral-loader"
+      id="purasangre-spiral-loader"
       ref={containerRef}
-      className={`fixed inset-0 z-[9999] overflow-hidden bg-background text-primary pointer-events-auto flex items-center justify-center ${className}`}
+      className={`fixed inset-0 z-[9999] overflow-hidden bg-background text-foreground pointer-events-auto flex items-center justify-center ${className}`}
       aria-hidden="true"
     >
       {/* Script síncrono para eliminar el elemento ANTES del primer renderizado si ya cargó en sesión */}
       <script
         dangerouslySetInnerHTML={{
-          __html: `try{if(sessionStorage.getItem('hitlabs_initial_loader_shown')==='true'){var el=document.getElementById('hitlabs-spiral-loader');if(el)el.style.display='none';}}catch(e){}`,
+          __html: `try{if(sessionStorage.getItem('purasangre_initial_loader_shown')==='true'){var el=document.getElementById('purasangre-spiral-loader');if(el)el.style.display='none';}}catch(e){}`,
         }}
       />
 
-      {/* Logo de Hitlabs sobre el fondo gris (z-10) */}
+      {/* Logo de Pura Sangre sobre el fondo (z-10) */}
       <div
         ref={logoRef}
-        className="relative z-10 flex items-center justify-center w-52 md:w-64 max-w-[65vw]"
+        className="relative z-10 flex items-center justify-center w-40 md:w-52 max-w-[55vw]"
       >
         <Image
-          src="/hitlabs.png"
-          alt="Hitlabs"
-          width={260}
-          height={130}
+          src="/purasangre-logo.svg"
+          alt="Pura Sangre"
+          width={1536}
+          height={1024}
           priority
           className="w-full h-auto object-contain"
         />

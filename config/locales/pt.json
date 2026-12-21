@@ -241,5 +241,110 @@
         "title": "Projetos Selecionados",
         "subtitle": "Software e Soluções",
         "explore": "Ver Estudo de Caso"
+    },
+    "landing": {
+        "hero": {
+            "studioLocations": "Córdoba · Buenos Aires · Latam",
+            "navWork": "Projetos",
+            "navMessage": "Enviar mensagem",
+            "navCall": "Agendar chamada",
+            "cardTitle": "2026 · Pura Sangre Studio",
+            "cardBody": "Construímos sistemas de gestão, plataformas web e delivery sem comissões.",
+            "cardLink": "Ver caso em destaque",
+            "introLeft": "Estúdio de Software",
+            "introRight": "Engenharia sob medida",
+            "headline": "Entendemos o seu problema, nós resolvemos",
+            "subheadline": "Software sob medida, sistemas de gestão e plataformas web para PMEs e comércios. Você paga apenas pelo que sua operação precisa.",
+            "ctaPrimary": "Conte seu problema",
+            "ctaSecondary": "Ver projetos",
+            "verticalCode": "PS-STUDIO // AR // 31.4201° S, 64.1888° W // CUSTOM-SOFTWARE // ZERO-BLOAT"
+        },
+        "manifesto": {
+            "eyebrow": "O problema real",
+            "centerTitle": "Chega de planilhas quebradas e sistemas engessados.",
+            "paraStart": "Muitas empresas perdem horas adaptando sua operação a ferramentas genéricas que cobram caro por funções que ninguém usa. ",
+            "paraHighlight": "Analisamos como você trabalha hoje, desenhamos uma arquitetura clara e construímos exatamente o que seu negócio precisa",
+            "paraEnd": " sem licenças eternas nem complexidade desnecessária.",
+            "paraSecond": "Quando o software se adapta a você — e não o contrário — sua equipe trabalha mais rápido e para de perder vendas.",
+            "sideTitle": "Como trabalhamos",
+            "pillars": [
+                { "num": "01", "title": "Orçamento fechado", "desc": "Escopo real definido desde o dia um, sem surpresas." },
+                { "num": "02", "title": "Protótipo em dias", "desc": "Você valida uma primeira versão rápido antes de escalar." },
+                { "num": "03", "title": "Entregas semanais", "desc": "Avanço transparente e lançamento em menos de 30 dias." }
+            ]
+        },
+        "servicesHeader": {
+            "eyebrow": "O que construímos",
+            "headline": "Soluções pensadas para operar sem atrito"
+        },
+        "projectsSection": {
+            "eyebrow": "Projetos em produção",
+            "headline": "Software real rodando hoje",
+            "visit": "Visitar projeto",
+            "featured": "Destaque"
+        },
+        "caseStudy": {
+            "eyebrow": "KIOSKITO · CASO EM DESTAQUE",
+            "headline": "Um ponto de venda tão ágil quanto o seu comércio.",
+            "scopeLabel": "ESCOPO",
+            "scopeValue": "Ponto de venda, delivery, estoque",
+            "resultLabel": "IMPACTO",
+            "resultValue": "0% comissão por pedido · controle total",
+            "cta": "VER ESTUDO DE CASO",
+            "previewTag": "PLATAFORMA COMERCIAL · 2026",
+            "previewTitle": "Caixa, estoque e pedidos em tempo real",
+            "previewMetrics": [
+                { "label": "Canal próprio", "value": "Sem intermediários" },
+                { "label": "Operação", "value": "Estoque + Turnos + Delivery" },
+                { "label": "Entrega", "value": "< 30 dias" }
+            ]
+        },
+        "services": [
+            {
+                "num": "01",
+                "title": "Software sob medida",
+                "items": ["Levantamento", "Arquitetura", "Desenvolvimento", "Suporte"]
+            },
+            {
+                "num": "02",
+                "title": "Sistemas de gestão",
+                "items": ["Estoque e vendas", "Agendamentos", "Finanças", "Relatórios"]
+            },
+            {
+                "num": "03",
+                "title": "Plataformas web",
+                "items": ["Design UI", "E-commerce", "Landings B2B", "SEO"]
+            },
+            {
+                "num": "04",
+                "title": "Módulos de delivery",
+                "items": ["Canal próprio", "Rastreamento ao vivo", "App entregadores", "Sem comissões"]
+            },
+            {
+                "num": "05",
+                "title": "Automação",
+                "items": ["Workflows", "Integrações", "WhatsApp", "Dashboards"]
+            }
+        ],
+        "contact": {
+            "headline": "Vamos construir algo que valha a pena.",
+            "bookCall": "Agendar chamada",
+            "orWrite": "Ou escreva para nós",
+            "replyTime": "Respondemos em até 24 horas.",
+            "whoLabel": "Quem está escrevendo?",
+            "whoOptions": ["Dono ou fundador", "Equipe de produto", "Quero colaborar"],
+            "introHello": "Olá, sou",
+            "namePlaceholder": "seu nome",
+            "introReply": ". Responda para",
+            "emailPlaceholder": "seu email",
+            "projectPlaceholder": "O que você está construindo e quando pretende lançar",
+            "forLabel": "Para que é? Escolha pelo menos um.",
+            "forOptions": ["Software sob medida", "Sistema de gestão", "Plataforma web", "Delivery", "Automação", "Ainda não sei"],
+            "privacyNote": "Usamos seus dados apenas para responder a você.",
+            "send": "Enviar",
+            "sending": "Enviando...",
+            "success": "Mensagem enviada. Responderemos em até 24 horas.",
+            "error": "Não foi possível enviar. Tente novamente ou acesse /contact."
+        }
     }
 }

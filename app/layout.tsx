@@ -1,60 +1,114 @@
 import type { Metadata } from 'next'
-import { Bebas_Neue, Caveat, Anton, Manrope } from 'next/font/google'
+import {
+  Bricolage_Grotesque,
+  Plus_Jakarta_Sans,
+  Space_Grotesk,
+  Syne,
+  Anton,
+  Oswald,
+  Bebas_Neue,
+  Archivo_Black,
+  Unbounded,
+  DM_Sans,
+  Instrument_Sans,
+  JetBrains_Mono,
+} from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 import { LanguageProvider } from '@/components/language-provider'
 import { LoaderProvider } from '@/components/loader-provider'
 import { dictionaries, defaultLocale } from '@/lib/i18n'
 
-const manrope = Manrope({
+const instrumentSans = Instrument_Sans({
   subsets: ["latin"],
-  variable: '--font-manrope'
+  variable: '--font-instrument-sans'
 })
 
-const bebasNeue = Bebas_Neue({
-  weight: '400',
+const bricolageGrotesque = Bricolage_Grotesque({
   subsets: ["latin"],
-  variable: '--font-display'
-});
+  variable: '--font-bricolage'
+})
 
-const caveat = Caveat({
+const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: '--font-script'
-});
+  variable: '--font-jakarta'
+})
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: '--font-space'
+})
+
+const syne = Syne({
+  subsets: ["latin"],
+  variable: '--font-syne'
+})
 
 const anton = Anton({
-  weight: '400',
+  weight: "400",
   subsets: ["latin"],
   variable: '--font-anton'
-});
+})
+
+const oswald = Oswald({
+  subsets: ["latin"],
+  variable: '--font-oswald'
+})
+
+const bebas = Bebas_Neue({
+  weight: "400",
+  subsets: ["latin"],
+  variable: '--font-bebas'
+})
+
+const archivoBlack = Archivo_Black({
+  weight: "400",
+  subsets: ["latin"],
+  variable: '--font-archivo'
+})
+
+const unbounded = Unbounded({
+  subsets: ["latin"],
+  variable: '--font-unbounded'
+})
+
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  variable: '--font-dmsans'
+})
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: '--font-jetbrains-mono'
+})
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://hitlabs.vercel.app'),
-  title: `HITLABS | ${dictionaries[defaultLocale].layout.titleSuffix}`,
+  metadataBase: new URL('https://purasangre.dev'),
+  title: `PURA SANGRE | ${dictionaries[defaultLocale].layout.titleSuffix}`,
   description: dictionaries[defaultLocale].layout.description,
   verification: {
     google: "HgfWs0opdYsJnLxJKTBmcg5x67klCbQf0ITXWpg52Ew",
   },
   appleWebApp: {
-    title: 'HITLABS',
+    title: 'PURA SANGRE',
   },
   openGraph: {
-    title: `HITLABS | ${dictionaries[defaultLocale].layout.titleSuffix}`,
+    title: `PURA SANGRE | ${dictionaries[defaultLocale].layout.titleSuffix}`,
     description: dictionaries[defaultLocale].layout.description,
-    siteName: 'HITLABS',
+    siteName: 'PURA SANGRE',
     type: 'website',
-    url: 'https://hitlabs.vercel.app',
+    url: 'https://purasangre.dev',
     images: [
       {
-        url: '/hitlabs.png',
-        width: 1200,
-        height: 630,
-        alt: 'HITLABS',
+        url: '/purasangre-logo.svg',
+        width: 1536,
+        height: 1024,
+        alt: 'PURA SANGRE',
       }
     ]
   },
   alternates: {
-    canonical: 'https://hitlabs.vercel.app',
+    canonical: 'https://purasangre.dev',
   }
 }
 
@@ -65,16 +119,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang={defaultLocale}>
-      <body className={`${manrope.variable} ${bebasNeue.variable} ${caveat.variable} ${anton.variable} font-sans bg-background text-foreground antialiased selection:bg-primary/20 selection:text-primary`}>
+      <body className={`${instrumentSans.variable} ${bricolageGrotesque.variable} ${plusJakarta.variable} ${spaceGrotesk.variable} ${syne.variable} ${anton.variable} ${oswald.variable} ${bebas.variable} ${archivoBlack.variable} ${unbounded.variable} ${dmSans.variable} ${jetbrainsMono.variable} font-sans bg-background text-foreground antialiased selection:bg-primary/20 selection:text-primary`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Organization',
-              name: 'HITLABS',
-              url: 'https://hitlabs.vercel.app',
-              logo: 'https://hitlabs.vercel.app/hitlabs.png',
+              name: 'PURA SANGRE',
+              url: 'https://purasangre.dev',
+              logo: 'https://purasangre.dev/purasangre-logo.svg',
             })
           }}
         />

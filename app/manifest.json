@@ -1,6 +1,6 @@
 {
-  "name": "HITLABS",
-  "short_name": "HIT",
+  "name": "PURA SANGRE",
+  "short_name": "PS",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
@@ -15,7 +15,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
+  "theme_color": "#0C0C0C",
+  "background_color": "#E8E0D2",
   "display": "standalone"
 }

@@ -4,81 +4,82 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #F4F7FB;
-  --foreground: #0A192F;
-  --card: #E6F0F9;
-  --card-foreground: #0A192F;
-  --popover: #F4F7FB;
-  --popover-foreground: #0A192F;
-  --primary: #2563EB;
-  --primary-foreground: #ffffff;
-  --secondary: #3B82F6;
-  --secondary-foreground: #ffffff;
-  --muted: #E6F0F9;
-  --muted-foreground: #475569;
-  --accent: #DBEAFE;
-  --accent-foreground: #1E3A8A;
-  --destructive: #ef4444;
-  --destructive-foreground: #ffffff;
-  --border: #CBD5E1;
-  --input: #E6F0F9;
-  --ring: #2563EB;
-  --chart-1: #2563EB;
-  --chart-2: #3B82F6;
-  --chart-3: #1D4ED8;
-  --chart-4: #60A5FA;
-  --chart-5: #93C5FD;
+  /* Pura Sangre palette — Light (Hueso base, Negro carbón text, Cemento secondary, Rojo sangre accent) */
+  --background: #E8E0D2;
+  --foreground: #0C0C0C;
+  --card: #DFD6C5;
+  --card-foreground: #0C0C0C;
+  --popover: #E8E0D2;
+  --popover-foreground: #0C0C0C;
+  --primary: #BF092F;
+  --primary-foreground: #E8E0D2;
+  --secondary: #77736E;
+  --secondary-foreground: #E8E0D2;
+  --muted: #DFD6C5;
+  --muted-foreground: #595651;
+  --accent: #D7CEBE;
+  --accent-foreground: #0C0C0C;
+  --destructive: #BF092F;
+  --destructive-foreground: #E8E0D2;
+  --border: #C8C0B2;
+  --input: #DFD6C5;
+  --ring: #BF092F;
+  --chart-1: #BF092F;
+  --chart-2: #0C0C0C;
+  --chart-3: #77736E;
+  --chart-4: #595651;
+  --chart-5: #C8C0B2;
   --radius: 0.5rem;
-  --sidebar: #E6F0F9;
-  --sidebar-foreground: #0A192F;
-  --sidebar-primary: #2563EB;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #3B82F6;
-  --sidebar-accent-foreground: #ffffff;
-  --sidebar-border: #CBD5E1;
-  --sidebar-ring: #2563EB;
+  --sidebar: #DFD6C5;
+  --sidebar-foreground: #0C0C0C;
+  --sidebar-primary: #BF092F;
+  --sidebar-primary-foreground: #E8E0D2;
+  --sidebar-accent: #D7CEBE;
+  --sidebar-accent-foreground: #0C0C0C;
+  --sidebar-border: #C8C0B2;
+  --sidebar-ring: #BF092F;
 }
 
 .dark {
-  --background: #0B1120;
-  --foreground: #F4F7FB;
-  --card: #1E293B;
-  --card-foreground: #F4F7FB;
-  --popover: #0B1120;
-  --popover-foreground: #F4F7FB;
-  --primary: #3B82F6;
-  --primary-foreground: #ffffff;
-  --secondary: #2563EB;
-  --secondary-foreground: #ffffff;
-  --muted: #1E293B;
-  --muted-foreground: #94A3B8;
-  --accent: #1E293B;
-  --accent-foreground: #F4F7FB;
-  --destructive: #f87171;
-  --destructive-foreground: #ffffff;
-  --border: #334155;
-  --input: #1E293B;
-  --ring: #3B82F6;
-  --chart-1: #3B82F6;
-  --chart-2: #2563EB;
-  --chart-3: #93C5FD;
-  --chart-4: #60A5FA;
-  --chart-5: #1D4ED8;
-  --sidebar: #0B1120;
-  --sidebar-foreground: #F4F7FB;
-  --sidebar-primary: #3B82F6;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #1E293B;
-  --sidebar-accent-foreground: #F4F7FB;
-  --sidebar-border: #334155;
-  --sidebar-ring: #3B82F6;
+  /* Pura Sangre palette — Dark (Negro carbón base, Hueso text, Cemento secondary, Rojo sangre accent) */
+  --background: #0C0C0C;
+  --foreground: #E8E0D2;
+  --card: #161513;
+  --card-foreground: #E8E0D2;
+  --popover: #0C0C0C;
+  --popover-foreground: #E8E0D2;
+  --primary: #BF092F;
+  --primary-foreground: #E8E0D2;
+  --secondary: #77736E;
+  --secondary-foreground: #E8E0D2;
+  --muted: #1B1A18;
+  --muted-foreground: #9A958E;
+  --accent: #1F1E1B;
+  --accent-foreground: #E8E0D2;
+  --destructive: #BF092F;
+  --destructive-foreground: #E8E0D2;
+  --border: #2B2926;
+  --input: #1B1A18;
+  --ring: #BF092F;
+  --chart-1: #BF092F;
+  --chart-2: #E8E0D2;
+  --chart-3: #77736E;
+  --chart-4: #9A958E;
+  --chart-5: #2B2926;
+  --sidebar: #0C0C0C;
+  --sidebar-foreground: #E8E0D2;
+  --sidebar-primary: #BF092F;
+  --sidebar-primary-foreground: #E8E0D2;
+  --sidebar-accent: #1F1E1B;
+  --sidebar-accent-foreground: #E8E0D2;
+  --sidebar-border: #2B2926;
+  --sidebar-ring: #BF092F;
 }
 
 @theme inline {
-  --font-sans: var(--font-manrope), sans-serif;
-  --font-mono: var(--font-mono, 'JetBrains Mono', monospace);
-  --font-display: var(--font-display), 'Bebas Neue', sans-serif;
-  --font-script: var(--font-script), 'Caveat', cursive;
+  --font-sans: var(--font-instrument-sans), sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+  --font-display: var(--font-jakarta), sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -122,11 +123,17 @@
     @apply border-border outline-ring/50;
   }
 
+  html,
+  body {
+    overscroll-behavior-y: none;
+  }
+
   body {
     @apply bg-background text-foreground;
-    font-weight: 300;
-    letter-spacing: -0.03em;
-    line-height: 1.2;
+    --font-display: var(--font-jakarta), sans-serif;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1.4;
   }
 
   a,
@@ -198,4 +205,43 @@
 @utility touch-target {
   min-width: var(--touch-target);
   min-height: var(--touch-target);
+}
+
+/* Editorial atmospheric mesh & film grain (Pura Sangre palette) */
+.editorial-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.7'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+.editorial-clouds {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 800 500' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.014' numOctaves='5' seed='7'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='1.7' intercept='-0.3'/%3E%3CfeFuncG type='linear' slope='1.4' intercept='-0.25'/%3E%3CfeFuncB type='linear' slope='1.4' intercept='-0.25'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E");
+  background-size: cover;
+}
+
+.editorial-dither {
+  background-image: radial-gradient(color-mix(in srgb, var(--foreground) 32%, transparent) 0.75px, transparent 0.75px);
+  background-size: 3px 3px;
+}
+
+.editorial-mesh-top {
+  background:
+    radial-gradient(60% 70% at 18% 22%, color-mix(in srgb, var(--background) 45%, transparent) 0%, transparent 62%),
+    radial-gradient(65% 75% at 78% 18%, color-mix(in srgb, var(--primary) 38%, transparent) 0%, transparent 60%),
+    radial-gradient(55% 65% at 52% 68%, color-mix(in srgb, var(--secondary) 35%, transparent) 0%, transparent 64%),
+    var(--background);
+}
+
+.editorial-mesh-bottom {
+  background:
+    radial-gradient(62% 72% at 22% 78%, color-mix(in srgb, var(--card) 85%, transparent) 0%, transparent 62%),
+    radial-gradient(65% 75% at 74% 72%, color-mix(in srgb, var(--primary) 22%, transparent) 0%, transparent 60%),
+    radial-gradient(55% 65% at 48% 38%, color-mix(in srgb, var(--secondary) 24%, transparent) 0%, transparent 64%),
+    var(--background);
+}
+
+.editorial-case-glow {
+  background:
+    radial-gradient(58% 72% at 25% 50%, color-mix(in srgb, var(--primary) 24%, transparent) 0%, transparent 70%),
+    radial-gradient(50% 65% at 80% 45%, color-mix(in srgb, var(--secondary) 28%, transparent) 0%, transparent 72%),
+    var(--card);
 }

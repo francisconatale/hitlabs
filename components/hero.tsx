@@ -1,122 +1,54 @@
+import Image from "next/image"
 import Link from "next/link"
-import { TranslationDict } from "@/lib/i18n"
 import { ArrowRight } from "lucide-react"
-import { Sticker, StickerConfig } from "@/components/sticker"
+import { TranslationDict } from "@/lib/i18n"
 
 interface HeroProps {
-  heroT: TranslationDict['hero']
+  heroT: TranslationDict["landing"]["hero"]
 }
-
-// Sticker configs — no more x/y percentages, positioning is CSS-driven
-const kioskitoConfig: StickerConfig = { shape: 'png', pngUrl: '/kioskito.svg', w: 140, h: 140, dieCut: 3, fold: false }
-const deliveryConfig: StickerConfig = { shape: 'png', pngUrl: '/kioskito_delivery.svg', w: 130, h: 130, dieCut: 3, fold: false }
-const arrowConfig: StickerConfig = { shape: 'png', pngUrl: '/logo.svg', w: 140, h: 140, dieCut: 1, fold: false }
-const fedeConfig: StickerConfig = { shape: 'png', pngUrl: '/fede.png', w: 160, h: 160, dieCut: 2, fold: false }
-const bienhechoConfig: StickerConfig = { shape: 'png', pngUrl: '/bienhecho.svg', w: 120, h: 120, dieCut: 3, fold: false }
 
 export function Hero({ heroT }: HeroProps) {
   return (
-    <section
-      className="w-full relative border-b border-border overflow-hidden pt-28 pb-20 lg:pt-36 lg:pb-32"
-      style={{ background: "var(--background)" }}
-    >
-      <div className="px-6 md:px-[54px] w-full max-w-7xl mx-auto relative z-10 pointer-events-none">
-        {/* ── Main block ── */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-end pointer-events-auto">
-
-          {/* ── Title Group: stickers travel with the title ── */}
-          <div className="lg:col-span-8 relative z-20">
-            {/* Kioskito — relative to title, top-left */}
-            <div className="hidden md:block" style={{ position: 'absolute', left: -135, top: -50 }}>
-              <Sticker
-                id="hero-kioskito"
-                config={kioskitoConfig}
-                rotate={-8}
-              />
-            </div>
-
-            {/* Delivery — relative to title, shifted more to the left */}
-            <div className="hidden md:block" style={{ position: 'absolute', right: -200, top: -40 }}>
-              <Sticker
-                id="hero-delivery"
-                config={deliveryConfig}
-                rotate={-3}
-              />
-            </div>
-
-            {/* FK Fede — relative to title, top-right */}
-            <div className="hidden md:block absolute z-40" style={{ position: 'absolute', right: 100, top: 50 }}>
-              <Sticker
-                id="hero-fede"
-                config={fedeConfig}
-                rotate={12}
-              />
-            </div>
-
-            <h1
-              className="font-bold uppercase tracking-tighter text-primary"
-              style={{
-                fontSize: "clamp(42px, 6.5vw, 96px)",
-                lineHeight: 0.95,
-              }}
-            >
-              {heroT.headlineMain}<br />
-              {heroT.headlineAccent}
-            </h1>
-          </div>
-
-          {/* ── Description Group ── */}
-          <div className="lg:col-span-4 flex flex-col gap-8 relative z-30">
-            <p
-              className="opacity-60 leading-relaxed text-sm md:text-base max-w-sm"
-              style={{ letterSpacing: "0.02em" }}
-            >
-              {heroT.subheadline}
-            </p>
-
-            <div>
-              <Link
-                href="/contact"
-                className="group inline-flex w-full sm:w-auto justify-center items-center gap-4 bg-primary text-primary-foreground px-8 py-4 uppercase font-bold md:hover:opacity-90 tap-press focus-ring transition-opacity pointer-events-auto shadow-lg shadow-primary/20"
-                style={{ fontSize: 12, letterSpacing: "0.1em" }}
-              >
-                {heroT.ctaPrimary}
-                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-              </Link>
-            </div>
-          </div>
-        </div>
+    <section className="relative w-full min-h-screen flex flex-col justify-end overflow-hidden bg-background pt-32 pb-16 md:pb-24">
+      {/* Top dithered clouds in Pura Sangre palette (Rojo sangre pastel, Cemento & Hueso) */}
+      <div className="absolute inset-x-0 top-0 h-[66vh] pointer-events-none overflow-hidden" aria-hidden="true">
+        <Image
+          src="/hero-clouds.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-top"
+        />
+        {/* Seamless fade into solid Hueso background behind headline */}
+        <div className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-background via-background/75 to-transparent" />
       </div>
 
-      {/* ── Global Decorations: relative to hero section ── */}
-      <div className="pointer-events-none">
-        {/* Arrow — bottom-left of hero */}
-        <div className="absolute hidden md:block" style={{ left: '1%', bottom: '30%' }}>
-          <Sticker
-            id="hero-arrow"
-            config={arrowConfig}
-            rotate={5}
-          />
-        </div>
+      {/* Main centered headline, value proposition & CTA */}
+      <div className="relative z-10 w-full max-w-5xl mx-auto px-6 md:px-12 flex flex-col items-center text-center my-auto pt-12">
+        <h1 className="font-[family-name:var(--font-display)] font-medium tracking-tighter text-foreground text-5xl sm:text-7xl md:text-8xl leading-[0.85] max-w-4xl">
+          {heroT.headline}
+        </h1>
 
-        {/* Bienhecho — center-right area */}
-        <div className="absolute hidden md:block" style={{ right: '12%', bottom: '30%' }}>
-          <Sticker
-            id="hero-bienhecho"
-            config={bienhechoConfig}
-            rotate={5}
-          />
-        </div>
-      </div>
+        <p className="mt-6 md:mt-8 max-w-xl text-sm sm:text-base md:text-lg leading-relaxed text-muted-foreground">
+          {heroT.subheadline}
+        </p>
 
-      {/* ── Background Technical Grid ── */}
-      <div className="absolute inset-0 pointer-events-none opacity-[0.03] z-0">
-        <div className="absolute left-1/4 top-0 bottom-0 w-px bg-foreground" />
-        <div className="absolute left-2/4 top-0 bottom-0 w-px bg-foreground" />
-        <div className="absolute left-3/4 top-0 bottom-0 w-px bg-foreground" />
-        <div className="absolute top-1/4 left-0 right-0 h-px bg-foreground" />
-        <div className="absolute top-2/4 left-0 right-0 h-px bg-foreground" />
-        <div className="absolute top-3/4 left-0 right-0 h-px bg-foreground" />
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-5">
+          <a
+            href="#home-contact"
+            className="group touch-target inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-primary text-primary-foreground text-xs sm:text-sm font-medium md:hover:opacity-90 tap-press focus-ring transition-opacity"
+          >
+            {heroT.ctaPrimary}
+            <ArrowRight className="w-4 h-4 transition-transform md:group-hover:translate-x-0.5" />
+          </a>
+          <Link
+            href="/proyectos"
+            className="touch-target inline-flex items-center text-xs sm:text-sm font-medium text-foreground underline underline-offset-4 decoration-foreground/40 md:hover:text-primary md:hover:decoration-primary tap-surface focus-ring transition-colors"
+          >
+            {heroT.ctaSecondary}
+          </Link>
+        </div>
       </div>
     </section>
   )

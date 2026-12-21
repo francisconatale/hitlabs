@@ -1,0 +1,159 @@
+{
+  "projects": [
+    {
+      "id": "kioskito",
+      "index": "01",
+      "title": "Kioskito",
+      "subtitle": "PLATAFORMA COMERCIAL",
+      "services": "PUNTO DE VENTA • DELIVERY • STOCK",
+      "year": "2026",
+      "location": "Córdoba, Argentina",
+      "descriptionParagraphs": [
+        "Kioskito es un sistema de Punto de Venta y gestión administrativa diseñado para comercios que necesitan ordenar sus ventas, stock y caja diaria.",
+        "Centraliza cobros, control de inventario y pedidos de delivery en una interfaz clara, pensada para operar rápido sin depender de planillas ni licencias externas."
+      ],
+      "features": [
+        {
+          "title": "Punto de venta",
+          "description": "Interfaz diseñada para cobrar rápido y reducir errores en caja."
+        },
+        {
+          "title": "Control de stock en tiempo real",
+          "description": "Infraestructura para manejar cientos de transacciones y stock actualizado."
+        },
+        {
+          "title": "Módulo de delivery",
+          "description": "Gestión de pedidos a domicilio sin comisiones de terceros."
+        }
+      ],
+      "logoUrl": "https://kioskito-web.vercel.app/kioskito-original.png",
+      "localLogo": "/kioskito.svg",
+      "screenshotUrl": "/kioskito-landing/landing_1.png",
+      "screenshots": [
+        "/kioskito-landing/landing_1.png",
+        "/kioskito-landing/landing_2.png",
+        "/kioskito-landing/landing_3.png",
+        "/kioskito-landing/landing_4.png",
+        "/kioskito-landing/landing_5.png"
+      ],
+      "websiteUrl": "https://kioskito-web.vercel.app"
+    },
+    {
+      "id": "agropilot",
+      "index": "02",
+      "title": "Agropilot",
+      "subtitle": "AGRICULTURA DE PRECISIÓN",
+      "services": "HARDWARE • SOFTWARE • RTK",
+      "year": "2026",
+      "location": "Argentina",
+      "descriptionParagraphs": [
+        "Para el lanzamiento de Agropilot desarrollamos una web enfocada en explicar de forma directa un producto de agricultura de precisión.",
+        "El sitio ordena la información técnica para responder dudas frecuentes del productor y facilitar el contacto comercial desde dispositivos móviles en el campo."
+      ],
+      "features": [
+        {
+          "title": "Arquitectura orientada a consulta",
+          "description": "Estructura pensada para guiar al productor agrícola desde el problema hasta el contacto directo."
+        },
+        {
+          "title": "Identidad visual y UI",
+          "description": "Interfaz clara que comunica la precisión técnica del producto."
+        },
+        {
+          "title": "Carga liviana para zonas rurales",
+          "description": "Optimizada para navegar desde el celular incluso con conectividad limitada."
+        }
+      ],
+      "logoUrl": "https://agropilot.vercel.app/logo.svg",
+      "screenshotUrl": "/agropilot-landing/agropilot-landing-1.png",
+      "screenshots": [
+        "/agropilot-landing/agropilot-landing-1.png",
+        "/agropilot-landing/agropilot-landing-2.png",
+        "/agropilot-landing/agropilot-landing-3.png"
+      ],
+      "websiteUrl": "https://agropilot.vercel.app"
+    },
+    {
+      "id": "federicokaenel",
+      "index": "03",
+      "title": "Federico Kaenel",
+      "subtitle": "INGENIERÍA INDUSTRIAL",
+      "services": "LANDING B2B • SEO • BRANDING",
+      "year": "2026",
+      "location": "Argentina",
+      "descriptionParagraphs": [
+        "Sitio web diseñado para una firma de ingeniería y estructuras metálicas que necesitaba un canal de contacto profesional.",
+        "Con un diseño sobrio, textos directos y estructura optimizada para buscadores, la web presenta los servicios técnicos de manera clara para clientes industriales."
+      ],
+      "features": [
+        {
+          "title": "Sitio web corporativo",
+          "description": "Interfaz limpia y directa para presentar servicios de ingeniería."
+        },
+        {
+          "title": "SEO técnico y semántico",
+          "description": "Estructura con Schema.org y buenas prácticas de indexación para visibilidad orgánica."
+        },
+        {
+          "title": "Copywriting B2B",
+          "description": "Mensajes claros diseñados para el sector de ingeniería industrial."
+        },
+        {
+          "title": "Branding y UI",
+          "description": "Identidad visual sobria acorde a servicios de estructuras metálicas."
+        }
+      ],
+      "logoUrl": "https://federicokaenel.vercel.app/icon0.svg",
+      "localLogo": "/fede.png",
+      "screenshotUrl": "/federico-landing/federicokanael_1.png",
+      "screenshots": [
+        "/federico-landing/federicokanael_1.png",
+        "/federico-landing/federicokanael_2.png",
+        "/federico-landing/federicokanael_3.png"
+      ],
+      "websiteUrl": "https://federicokaenel.vercel.app"
+    },
+    {
+      "id": "bienhecho",
+      "index": "04",
+      "title": "Bien Hecho",
+      "subtitle": "HERRAMIENTA SAAS",
+      "services": "PRESUPUESTOS • PDF • WHATSAPP",
+      "year": "2026",
+      "location": "Argentina",
+      "descriptionParagraphs": [
+        "Bien Hecho es una aplicación web para que trabajadores de oficios armen y envíen presupuestos desde el celular.",
+        "Reemplaza los mensajes sueltos y planillas por cotizaciones en PDF listas para compartir por WhatsApp, ayudando a presentar cada trabajo de forma ordenada."
+      ],
+      "features": [
+        {
+          "title": "Diseño mobile-first",
+          "description": "Flujos pensados para armar presupuestos en la calle desde el celular."
+        },
+        {
+          "title": "Generación de PDF",
+          "description": "Plantillas por oficio con cálculo automático y descarga inmediata."
+        },
+        {
+          "title": "Envío por WhatsApp",
+          "description": "Compartí el presupuesto con el cliente en un toque."
+        },
+        {
+          "title": "Identidad de marca",
+          "description": "Presentación prolija para trabajadores independientes."
+        }
+      ],
+      "logoUrl": "https://bienhecho.vercel.app/icon.svg",
+      "localLogo": "/bienhecho.svg",
+      "screenshotUrl": "/bienhecho-landing/bienhecho_1.png",
+      "screenshots": [
+        "/bienhecho-landing/bienhecho_1.png",
+        "/bienhecho-landing/bienhecho_2.png",
+        "/bienhecho-landing/bienhecho_3.png",
+        "/bienhecho-landing/bienhecho_4.png",
+        "/bienhecho-landing/bienhecho_5.png"
+      ],
+      "websiteUrl": "https://bienhecho.vercel.app"
+    }
+  ]
+}
