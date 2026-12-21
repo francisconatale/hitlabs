@@ -106,12 +106,6 @@
             "developers": "Budgets met"
         }
     },
-    "finalCta": {
-        "headline": "Ready to start your project?",
-        "subheadline": "Tell us what problem you want to solve and how much you have to invest. We tell you what can be done and how to do it well.",
-        "cta": "Let's talk without obligation",
-        "noCreditCard": "Free 30-min intro call"
-    },
     "referidos": {
         "hero": {
             "badge": "Referral Program",
@@ -233,6 +227,41 @@
         "explore": "Explore Case Study"
     },
     "landing": {
+        "faq": {
+            "title": "Frequently asked questions",
+            "items": [
+                {
+                    "question": "How much does a project cost?",
+                    "answer": "It depends on what you need, but we always work with a fixed budget and clear scope before starting. Tell us the problem you want to solve and we tell you the cost and timeline."
+                },
+                {
+                    "question": "How long does the first version take?",
+                    "answer": "We build a first version in days or a few weeks depending on the project size, and refine it with your feedback until it actually works for you."
+                },
+                {
+                    "question": "Do you work with businesses that are just starting out?",
+                    "answer": "Yes. We adapt the solution and budget to your current stage, from an online store or portfolio to a more complete point of sale."
+                },
+                {
+                    "question": "How do you connect AI to my tools?",
+                    "answer": "We integrate automations and AI with the tools you already use (spreadsheets, messaging, billing, stock) so you do not enter data twice or rely on manual steps."
+                },
+                {
+                    "question": "What happens after delivery?",
+                    "answer": "We leave the system running, show you how to use it, and stay available for support and improvements."
+                }
+            ]
+        },
+        "footer": {
+            "headline": "Tell us what you need and we build it.",
+            "cta": "Write to us"
+        },
+        "intro": {
+            "eyebrow": "What we do",
+            "statementStart": "Custom software for entrepreneurs and businesses: ",
+            "statementHighlight": "online stores, portfolios, points of sale, automations and AI connected to your tools",
+            "statementEnd": ". Tell us what you need and we build it."
+        },
         "hero": {
             "studioLocations": "Córdoba · Buenos Aires · Latam",
             "navWork": "Work",
@@ -248,20 +277,6 @@
             "ctaPrimary": "Tell us your problem",
             "ctaSecondary": "View projects",
             "verticalCode": "PS-STUDIO // AR // 31.4201° S, 64.1888° W // CUSTOM-SOFTWARE // ZERO-BLOAT"
-        },
-        "manifesto": {
-            "eyebrow": "The real problem",
-            "centerTitle": "No more broken spreadsheets or bloated off-the-shelf tools.",
-            "paraStart": "Most businesses waste hours forcing their workflow into generic software that charges extra for features they never touch. ",
-            "paraHighlight": "We study how you operate today, design a clear architecture, and build exactly what your business needs",
-            "paraEnd": " without endless license fees or unnecessary complexity.",
-            "paraSecond": "When software fits your operation—not the other way around—your team moves faster and stops losing sales.",
-            "sideTitle": "How we work",
-            "pillars": [
-                { "num": "01", "title": "Fixed scope & budget", "desc": "Clear deliverables from day one, with zero surprises." },
-                { "num": "02", "title": "Prototype in days", "desc": "Validate a working version early before scaling up." },
-                { "num": "03", "title": "Weekly releases", "desc": "Transparent progress and launch in under 30 days." }
-            ]
         },
         "servicesHeader": {
             "eyebrow": "What we build",
@@ -289,31 +304,21 @@
                 { "label": "Launch", "value": "< 30 days" }
             ]
         },
-        "services": [
+        "projects": [
             {
-                "num": "01",
-                "title": "Custom software",
-                "items": ["Discovery", "Architecture", "Development", "Support"]
+                "name": "Zoka",
+                "description": "Management for a 3D printing workshop: stock, jobs and deliveries.",
+                "image": "/zoka-app.png"
             },
             {
-                "num": "02",
-                "title": "Management systems",
-                "items": ["Stock & sales", "Scheduling", "Finance", "Reporting"]
+                "name": "Bien Hecho",
+                "description": "PDF quotes and tracking for clients, jobs and payments.",
+                "image": "/bienhecho-landing/bienhecho_1.png"
             },
             {
-                "num": "03",
-                "title": "Web platforms",
-                "items": ["UI design", "E-commerce", "B2B landings", "SEO"]
-            },
-            {
-                "num": "04",
-                "title": "Delivery modules",
-                "items": ["Direct channel", "Live tracking", "Driver app", "Zero fees"]
-            },
-            {
-                "num": "05",
-                "title": "Automation",
-                "items": ["Workflows", "Integrations", "WhatsApp", "Live dashboards"]
+                "name": "Kioskito",
+                "description": "Point of sale for kiosks and shops: sales, stock, cash register and delivery.",
+                "image": "/kioskito-landing/landing_1.png"
             }
         ],
         "contact": {

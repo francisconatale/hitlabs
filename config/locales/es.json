@@ -106,12 +106,6 @@
             "developers": "Presupuestos cumplidos"
         }
     },
-    "finalCta": {
-        "headline": "¿Arrancamos tu proyecto?",
-        "subheadline": "Contanos qué problema querés resolver y cuánto tenés para invertir. Nosotros te decimos qué se puede hacer y cómo hacerlo bien.",
-        "cta": "Hablemos sin compromiso",
-        "noCreditCard": "Primera reunión de 30 min sin costo"
-    },
     "referidos": {
         "hero": {
             "badge": "Programa de Referidos",
@@ -243,6 +237,41 @@
         "explore": "Ver Caso de Estudio"
     },
     "landing": {
+        "faq": {
+            "title": "Preguntas frecuentes",
+            "items": [
+                {
+                    "question": "¿Cuánto cuesta un proyecto?",
+                    "answer": "Depende de lo que necesites, pero siempre trabajamos con presupuesto cerrado y alcance claro antes de arrancar. Nos contás qué problema querés resolver y te decimos cuánto sale y en cuánto tiempo."
+                },
+                {
+                    "question": "¿Cuánto tarda la primera versión?",
+                    "answer": "Armamos una primera versión en días o pocas semanas según el tamaño del proyecto, y la vamos ajustando con tu feedback hasta que te sirva de verdad."
+                },
+                {
+                    "question": "¿Trabajan con emprendimientos que recién arrancan?",
+                    "answer": "Sí. Adaptamos la solución y el presupuesto al momento de tu negocio, desde una tienda online o un portfolio hasta un punto de venta más completo."
+                },
+                {
+                    "question": "¿Cómo conectan la IA a mis herramientas?",
+                    "answer": "Integramos automatizaciones e IA con las herramientas que ya usás (planillas, mensajes, facturación, stock) para que no cargues los datos dos veces ni dependas de procesos manuales."
+                },
+                {
+                    "question": "¿Qué pasa después de la entrega?",
+                    "answer": "Te dejamos el sistema funcionando, te mostramos cómo usarlo y seguimos disponibles para soporte y mejoras."
+                }
+            ]
+        },
+        "footer": {
+            "headline": "Nos contás qué necesitás y lo construimos.",
+            "cta": "Escribinos"
+        },
+        "intro": {
+            "eyebrow": "Qué hacemos",
+            "statementStart": "Software a medida para emprendedores y comercios: ",
+            "statementHighlight": "tienda online, portfolios, puntos de venta, automatizaciones e IA conectada a tus herramientas",
+            "statementEnd": ". Nos contás qué necesitás y lo construimos."
+        },
         "hero": {
             "studioLocations": "Córdoba · Buenos Aires · Latam",
             "navWork": "Proyectos",
@@ -258,20 +287,6 @@
             "ctaPrimary": "Contanos tu problema",
             "ctaSecondary": "Ver proyectos",
             "verticalCode": "PS-STUDIO // AR // 31.4201° S, 64.1888° W // CUSTOM-SOFTWARE // ZERO-BLOAT"
-        },
-        "manifesto": {
-            "eyebrow": "El problema real",
-            "centerTitle": "Basta de planillas rotas y sistemas enlatados.",
-            "paraStart": "Muchas empresas pierden horas adaptando su operación a herramientas genéricas que cobran de más por funciones que no usan. ",
-            "paraHighlight": "Nosotros analizamos cómo trabajás hoy, diseñamos una arquitectura clara y construimos exactamente lo que tu negocio necesita",
-            "paraEnd": " sin licencias eternas ni complejidad innecesaria.",
-            "paraSecond": "Cuando el software se adapta a vos —y no al revés—, tu equipo trabaja más rápido, ordenás tu caja y dejás de perder ventas.",
-            "sideTitle": "Cómo trabajamos",
-            "pillars": [
-                { "num": "01", "title": "Presupuesto cerrado", "desc": "Definimos alcance real desde el día uno, sin sorpresas." },
-                { "num": "02", "title": "Prototipo en días", "desc": "Validás una primera versión rápido antes de escalar." },
-                { "num": "03", "title": "Entregas semanales", "desc": "Avance transparente y salida a producción en menos de 30 días." }
-            ]
         },
         "servicesHeader": {
             "eyebrow": "Qué construimos",
@@ -299,31 +314,21 @@
                 { "label": "Despliegue", "value": "< 30 días" }
             ]
         },
-        "services": [
+        "projects": [
             {
-                "num": "01",
-                "title": "Software a medida",
-                "items": ["Relevamiento", "Arquitectura", "Desarrollo", "Soporte"]
+                "name": "Zoka",
+                "description": "Gestión para taller de impresión 3D: stock, trabajos y entregas.",
+                "image": "/zoka-app.png"
             },
             {
-                "num": "02",
-                "title": "Sistemas de gestión",
-                "items": ["Stock y ventas", "Turnos", "Finanzas", "Reportes"]
+                "name": "Bien Hecho",
+                "description": "Presupuestos en PDF y control de clientes, trabajos y cobros.",
+                "image": "/bienhecho-landing/bienhecho_1.png"
             },
             {
-                "num": "03",
-                "title": "Plataformas web",
-                "items": ["Diseño UI", "E-commerce", "Landings B2B", "SEO"]
-            },
-            {
-                "num": "04",
-                "title": "Módulos de delivery",
-                "items": ["Canal propio", "Tracking en vivo", "App repartidores", "Sin comisiones"]
-            },
-            {
-                "num": "05",
-                "title": "Automatización",
-                "items": ["Workflows", "Integraciones", "WhatsApp", "Dashboards"]
+                "name": "Kioskito",
+                "description": "Punto de venta para kioscos y comercios: ventas, stock, caja y delivery.",
+                "image": "/kioskito-landing/landing_1.png"
             }
         ],
         "contact": {
