@@ -16,7 +16,6 @@ import {
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 import { LanguageProvider } from '@/components/language-provider'
-import { LoaderProvider } from '@/components/loader-provider'
 import { dictionaries, defaultLocale } from '@/lib/i18n'
 
 const instrumentSans = Instrument_Sans({
@@ -133,9 +132,7 @@ export default function RootLayout({
           }}
         />
         <LanguageProvider>
-          <LoaderProvider>
-            {children}
-          </LoaderProvider>
+          {children}
         </LanguageProvider>
         <Analytics />
       </body>
