@@ -52,10 +52,25 @@ describe("Design System Guard", () => {
       "@utility touch-target",
       "@utility surface-card",
       "@utility surface-section",
+      "@utility eyebrow",
+      "@utility btn-primary-pill",
+      "@utility link-editorial",
+      "@utility chip-editorial",
     ];
     for (const token of required) {
       assert.ok(globalsCss.includes(token), `Missing token or utility: ${token}`);
     }
+  });
+
+  it("forbids decorative blur-3xl mesh blobs and verbose font-[family-name:var(--font-display)] syntax", () => {
+    const blurOffenders = uiFiles
+      .filter((f) => /\bblur-3xl\b/.test(fs.readFileSync(f, "utf8")))
+      .map((f) => path.relative(ROOT, f));
+    const fontOffenders = uiFiles
+      .filter((f) => /font-\[family-name:var\(--font-display\)\]/.test(fs.readFileSync(f, "utf8")))
+      .map((f) => path.relative(ROOT, f));
+    assert.deepEqual(blurOffenders, []);
+    assert.deepEqual(fontOffenders, []);
   });
 
   it("forbids hardcoded Tailwind palette classes, hex utilities, and black/white classes outside semantic tokens", () => {

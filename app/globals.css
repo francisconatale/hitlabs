@@ -4,7 +4,7 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Pura Sangre palette — Light (Hueso base, Negro carbón text, Cemento secondary, Rojo sangre accent) */
+  /* Pura Sangre palette — Light (Hueso base, Negro carbón ink, Cemento secondary, Rojo sangre accent) */
   --background: #E8E0D2;
   --foreground: #0C0C0C;
   --card: #DFD6C5;
@@ -38,10 +38,20 @@
   --sidebar-accent-foreground: #0C0C0C;
   --sidebar-border: #C8C0B2;
   --sidebar-ring: #BF092F;
+
+  /* Interaction & touch tokens */
+  --touch-target: 44px;
+  --control-height: 48px;
+  --press-duration: 150ms;
+  --press-scale: 0.96;
+  --ease-spring: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --tap-surface: color-mix(in srgb, var(--foreground) 8%, transparent);
+  --hover-surface: color-mix(in srgb, var(--foreground) 5%, transparent);
+  --focus-ring-color: color-mix(in srgb, var(--ring) 40%, transparent);
 }
 
 .dark {
-  /* Pura Sangre palette — Dark (Negro carbón base, Hueso text, Cemento secondary, Rojo sangre accent) */
+  /* Pura Sangre palette — Dark (Negro carbón base, Hueso ink, Cemento secondary, Rojo sangre accent) */
   --background: #0C0C0C;
   --foreground: #E8E0D2;
   --card: #161513;
@@ -78,7 +88,7 @@
 
 @theme inline {
   --font-sans: var(--font-instrument-sans), sans-serif;
-  --font-mono: var(--font-jetbrains-mono), monospace;
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
   --font-display: var(--font-jakarta), sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -123,14 +133,14 @@
     @apply border-border outline-ring/50;
   }
 
-  html,
-  body {
+  html {
+    scroll-behavior: smooth;
     overscroll-behavior-y: none;
   }
 
   body {
     @apply bg-background text-foreground;
-    --font-display: var(--font-jakarta), sans-serif;
+    overscroll-behavior-y: none;
     font-weight: 400;
     letter-spacing: -0.02em;
     line-height: 1.4;
@@ -144,17 +154,7 @@
   }
 }
 
-:root {
-  --touch-target: 44px;
-  --control-height: 48px;
-  --press-duration: 150ms;
-  --press-scale: 0.96;
-  --ease-spring: cubic-bezier(0.2, 0.8, 0.2, 1);
-  --tap-surface: color-mix(in srgb, var(--foreground) 8%, transparent);
-  --hover-surface: color-mix(in srgb, var(--foreground) 5%, transparent);
-  --focus-ring-color: color-mix(in srgb, var(--ring) 40%, transparent);
-}
-
+/* Surfaces */
 @utility surface-card {
   background-color: var(--card);
   border: 1px solid var(--border);
@@ -167,6 +167,7 @@
   border-radius: var(--radius-lg);
 }
 
+/* Interaction & touch parity */
 @utility tap-surface {
   transition-property: background-color, border-color, color;
   transition-duration: var(--press-duration);
@@ -207,41 +208,111 @@
   min-height: var(--touch-target);
 }
 
-/* Editorial atmospheric mesh & film grain (Pura Sangre palette) */
-.editorial-grain {
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.7'/%3E%3C/svg%3E");
-  background-size: 160px 160px;
+/* Hero & Navbar canonical editorial primitives */
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--primary);
 }
 
-.editorial-clouds {
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 800 500' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.014' numOctaves='5' seed='7'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='1.7' intercept='-0.3'/%3E%3CfeFuncG type='linear' slope='1.4' intercept='-0.25'/%3E%3CfeFuncB type='linear' slope='1.4' intercept='-0.25'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E");
-  background-size: cover;
+@utility btn-primary-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  min-width: var(--touch-target);
+  min-height: var(--touch-target);
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1;
+  transition-property: opacity, transform;
+  transition-duration: var(--press-duration);
+  transition-timing-function: var(--ease-spring);
+  &:active:not(:disabled),
+  &[data-pressed]:not(:disabled) {
+    transform: scale(var(--press-scale));
+  }
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--focus-ring-color);
+  }
+  @media (min-width: 768px) {
+    &:hover:not(:disabled) {
+      opacity: 0.9;
+    }
+  }
 }
 
-.editorial-dither {
-  background-image: radial-gradient(color-mix(in srgb, var(--foreground) 32%, transparent) 0.75px, transparent 0.75px);
-  background-size: 3px 3px;
+@utility link-editorial {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-target);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  color: var(--foreground);
+  text-decoration-line: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: color-mix(in srgb, var(--foreground) 45%, transparent);
+  transition-property: color, text-decoration-color, background-color;
+  transition-duration: var(--press-duration);
+  transition-timing-function: ease-out;
+  &:active:not(:disabled) {
+    background-color: var(--tap-surface);
+  }
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--focus-ring-color);
+  }
+  @media (min-width: 768px) {
+    &:hover:not(:disabled) {
+      color: var(--primary);
+      text-decoration-color: var(--primary);
+    }
+  }
 }
 
-.editorial-mesh-top {
-  background:
-    radial-gradient(60% 70% at 18% 22%, color-mix(in srgb, var(--background) 45%, transparent) 0%, transparent 62%),
-    radial-gradient(65% 75% at 78% 18%, color-mix(in srgb, var(--primary) 38%, transparent) 0%, transparent 60%),
-    radial-gradient(55% 65% at 52% 68%, color-mix(in srgb, var(--secondary) 35%, transparent) 0%, transparent 64%),
-    var(--background);
-}
-
-.editorial-mesh-bottom {
-  background:
-    radial-gradient(62% 72% at 22% 78%, color-mix(in srgb, var(--card) 85%, transparent) 0%, transparent 62%),
-    radial-gradient(65% 75% at 74% 72%, color-mix(in srgb, var(--primary) 22%, transparent) 0%, transparent 60%),
-    radial-gradient(55% 65% at 48% 38%, color-mix(in srgb, var(--secondary) 24%, transparent) 0%, transparent 64%),
-    var(--background);
-}
-
-.editorial-case-glow {
-  background:
-    radial-gradient(58% 72% at 25% 50%, color-mix(in srgb, var(--primary) 24%, transparent) 0%, transparent 70%),
-    radial-gradient(50% 65% at 80% 45%, color-mix(in srgb, var(--secondary) 28%, transparent) 0%, transparent 72%),
-    var(--card);
+@utility chip-editorial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--touch-target);
+  min-height: var(--touch-target);
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border);
+  background-color: color-mix(in srgb, var(--background) 60%, transparent);
+  color: var(--muted-foreground);
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1;
+  transition-property: border-color, color, background-color, transform;
+  transition-duration: var(--press-duration);
+  transition-timing-function: var(--ease-spring);
+  &:active:not(:disabled) {
+    transform: scale(var(--press-scale));
+  }
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--focus-ring-color);
+  }
+  &[data-active="true"] {
+    border-color: var(--primary);
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+  }
+  @media (min-width: 768px) {
+    &:not([data-active="true"]):hover:not(:disabled) {
+      border-color: color-mix(in srgb, var(--foreground) 45%, transparent);
+      color: var(--foreground);
+    }
+  }
 }
