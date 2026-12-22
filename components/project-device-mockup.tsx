@@ -68,7 +68,7 @@ export function ProjectDeviceMockup({
         <div
           className={`${
             compact
-              ? "w-[215px] sm:w-[220px] xl:w-[240px] rounded-t-[2rem] p-2"
+              ? "w-[240px] sm:w-[220px] xl:w-[240px] rounded-t-[2rem] p-2"
               : "w-[250px] sm:w-[275px] rounded-t-[2.25rem] p-2.5"
           } border-2 border-b-0 border-border bg-background pb-0 shadow-md`}
         >
@@ -79,7 +79,9 @@ export function ProjectDeviceMockup({
           >
             <div
               className={`${
-                compact ? "max-h-[300px] sm:max-h-[320px]" : "max-h-[340px] sm:max-h-[380px]"
+                compact
+                  ? "max-h-[320px]"
+                  : "max-h-[340px] sm:max-h-[380px]"
               } w-full overflow-hidden bg-background`}
             >
               <Image
