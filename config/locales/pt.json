@@ -237,33 +237,22 @@
         "explore": "Ver Estudo de Caso"
     },
     "landing": {
-        "commitments": {
-            "title": "O que você pode esperar",
-            "items": [
-                {
-                    "label": "Orçamento fechado",
-                    "detail": "Escopo claro e preço acordado antes de começar."
-                },
-                {
-                    "label": "Primeira versão em dias",
-                    "detail": "Um protótipo funcional em dias ou poucas semanas, conforme o projeto."
-                },
-                {
-                    "label": "Suporte depois da entrega",
-                    "detail": "Mostramos como usar e seguimos disponíveis para melhorias."
-                }
-            ]
-        },
         "faq": {
-            "title": "Perguntas frequentes",
+            "title": "Tudo na mesa.",
+            "subtitle": "Sem sanfonas nem letra miúda escondida. Se ficou outra dúvida, chama direto.",
+            "cta": "Falar no WhatsApp",
             "items": [
                 {
                     "question": "Quanto custa um projeto?",
                     "answer": "Depende do que você precisa, mas sempre trabalhamos com orçamento fechado e escopo claro antes de começar. Você conta o problema que quer resolver e dizemos quanto custa e em quanto tempo."
                 },
                 {
+                    "question": "Preciso pagar licenças mensais ou comissões?",
+                    "answer": "Não. O software é feito para a sua operação: sem licenças externas forçadas e com 0% de comissão por pedido no seu canal próprio de delivery."
+                },
+                {
                     "question": "Quanto tempo leva a primeira versão?",
-                    "answer": "Criamos uma primeira versão em dias ou poucas semanas conforme o tamanho do projeto e vamos ajustando com o seu feedback até que sirva de verdade."
+                    "answer": "Criamos uma primeira versão em menos de 30 dias — dias ou poucas semanas conforme o tamanho do projeto — e vamos ajustando com o seu feedback até que sirva de verdade."
                 },
                 {
                     "question": "Vocês trabalham com empreendimentos que estão começando?",
@@ -294,7 +283,7 @@
             "navWork": "Projetos",
             "navMessage": "Enviar mensagem",
             "navCall": "Agendar chamada",
-            "cardTitle": "2026 · Pura Sangre Studio",
+            "cardTitle": "2026 · Sangre Pura Studio",
             "cardBody": "Construímos sistemas de gestão, plataformas web e delivery sem comissões.",
             "cardLink": "Ver caso em destaque",
             "introLeft": "Estúdio de Software",
@@ -312,7 +301,7 @@
         "projectsSection": {
             "eyebrow": "Projetos em produção",
             "headline": "Software real rodando hoje",
-            "visit": "Visitar projeto",
+            "visit": "Ver projeto",
             "featured": "Destaque"
         },
         "caseStudy": {
@@ -321,31 +310,46 @@
             "scopeLabel": "ESCOPO",
             "scopeValue": "Ponto de venda, delivery, estoque",
             "resultLabel": "IMPACTO",
-            "resultValue": "0% comissão por pedido · controle total",
-            "cta": "VER ESTUDO DE CASO",
+            "resultValue": "0% de comissão por pedido · canal próprio",
+            "cta": "Ver projeto",
             "previewTag": "PLATAFORMA COMERCIAL · 2026",
             "previewTitle": "Caixa, estoque e pedidos em tempo real",
             "previewMetrics": [
-                { "label": "Canal próprio", "value": "Sem intermediários" },
-                { "label": "Operação", "value": "Estoque + Turnos + Delivery" },
-                { "label": "Entrega", "value": "< 30 dias" }
+                {
+                    "label": "Canal próprio",
+                    "value": "Sem intermediários"
+                },
+                {
+                    "label": "Comissão por pedido",
+                    "value": "0%"
+                },
+                {
+                    "label": "Primeira versão",
+                    "value": "Menos de 30 dias"
+                }
             ]
         },
         "projects": [
             {
                 "name": "Zoka",
-                "description": "Gestão para oficina de impressão 3D: estoque, trabalhos e entregas.",
-                "image": "/zoka-app.png"
+                "description": "Loja online de impressão 3D com a identidade da marca, catálogo claro e fluxo simples de compra.",
+                "image": "/zoka-mobile.png",
+                "device": "mobile",
+                "url": "https://zoka-vert.vercel.app/"
             },
             {
                 "name": "Bien Hecho",
                 "description": "Orçamentos em PDF e controle de clientes, trabalhos e cobranças.",
-                "image": "/bienhecho-landing/bienhecho_1.png"
+                "image": "/bienhecho-mobile.png",
+                "device": "mobile",
+                "url": "https://bienhecho.app"
             },
             {
                 "name": "Kioskito",
                 "description": "Ponto de venda para comércios: vendas, estoque, caixa e delivery.",
-                "image": "/kioskito-landing/landing_1.png"
+                "image": "/kioskito-desktop.png",
+                "device": "desktop",
+                "url": "https://kioskito.app"
             }
         ],
         "contact": {
@@ -354,14 +358,25 @@
             "orWrite": "Ou escreva para nós",
             "replyTime": "Respondemos em até 24 horas.",
             "whoLabel": "Quem está escrevendo?",
-            "whoOptions": ["Dono ou fundador", "Equipe de produto", "Quero colaborar"],
+            "whoOptions": [
+                "Dono ou fundador",
+                "Equipe de produto",
+                "Quero colaborar"
+            ],
             "introHello": "Olá, sou",
             "namePlaceholder": "seu nome",
             "introReply": ". Responda para",
             "emailPlaceholder": "seu email",
             "projectPlaceholder": "O que você está construindo e quando pretende lançar",
             "forLabel": "Para que é? Escolha pelo menos um.",
-            "forOptions": ["Software sob medida", "Sistema de gestão", "Plataforma web", "Delivery", "Automação", "Ainda não sei"],
+            "forOptions": [
+                "Software sob medida",
+                "Sistema de gestão",
+                "Plataforma web",
+                "Delivery",
+                "Automação",
+                "Ainda não sei"
+            ],
             "privacyNote": "Usamos seus dados apenas para responder a você.",
             "send": "Enviar",
             "sending": "Enviando...",

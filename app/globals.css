@@ -4,7 +4,7 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Pura Sangre palette — Light (Hueso base, Negro carbón ink, Cemento secondary, Rojo sangre accent) */
+  /* Sangre Pura palette — Light (Hueso base, Negro carbón ink, Cemento secondary, Rojo sangre accent) */
   --background: #E8E0D2;
   --foreground: #0C0C0C;
   --card: #DFD6C5;
@@ -51,7 +51,7 @@
 }
 
 .dark {
-  /* Pura Sangre palette — Dark (Negro carbón base, Hueso ink, Cemento secondary, Rojo sangre accent) */
+  /* Sangre Pura palette — Dark (Negro carbón base, Hueso ink, Cemento secondary, Rojo sangre accent) */
   --background: #0C0C0C;
   --foreground: #E8E0D2;
   --card: #161513;

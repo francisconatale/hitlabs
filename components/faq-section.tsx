@@ -1,8 +1,4 @@
-"use client"
-
-import { useState } from "react"
-import { motion, useReducedMotion } from "framer-motion"
-import { Plus } from "lucide-react"
+import { ArrowUpRight } from "lucide-react"
 import { TranslationDict } from "@/lib/i18n"
 import { FadeIn } from "@/components/motion-wrapper"
 
@@ -10,71 +6,66 @@ interface FaqSectionProps {
   faqT: TranslationDict["landing"]["faq"]
 }
 
-export function FaqSection({ faqT }: FaqSectionProps) {
-  const [openIndex, setOpenIndex] = useState<number | null>(null)
-  const reduceMotion = useReducedMotion()
+const WHATSAPP_URL = "https://wa.me/5493468535148"
 
+export function FaqSection({ faqT }: FaqSectionProps) {
   return (
     <section
       aria-labelledby="faq-title"
       className="relative w-full bg-background text-foreground py-20 md:py-28"
     >
-      <div className="w-full max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
-        <FadeIn duration={0.7} yOffset={24} className="lg:col-span-4">
+      <div className="w-full max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        <FadeIn
+          duration={0.7}
+          yOffset={24}
+          className="lg:col-span-4 lg:sticky lg:top-28"
+        >
           <h2
             id="faq-title"
-            className="font-display font-medium tracking-[-0.035em] text-3xl sm:text-4xl md:text-5xl leading-[1.05] text-balance"
+            className="font-display font-medium tracking-[-0.035em] text-3xl sm:text-4xl md:text-5xl leading-[1.03] text-balance"
           >
             {faqT.title}
           </h2>
+          <p className="mt-4 text-sm sm:text-base text-muted-foreground leading-relaxed max-w-xs">
+            {faqT.subtitle}
+          </p>
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group link-editorial mt-5 gap-1.5 text-sm sm:text-base"
+          >
+            {faqT.cta}
+            <ArrowUpRight
+              className="w-4 h-4 transition-transform md:group-hover:translate-x-0.5 md:group-hover:-translate-y-0.5"
+              aria-hidden="true"
+            />
+          </a>
         </FadeIn>
 
-        <div className="lg:col-span-8 border-t border-border">
-          {faqT.items.map((item, index) => {
-            const isOpen = openIndex === index
-            return (
-              <FadeIn
-                key={item.question}
-                delay={index * 0.06}
-                duration={0.7}
-                yOffset={20}
-                className="border-b border-border"
+        <div className="lg:col-span-8">
+          {faqT.items.map((item, index) => (
+            <FadeIn
+              key={item.question}
+              delay={index * 0.05}
+              duration={0.6}
+              yOffset={18}
+              className="grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-6 py-7 border-t border-border last:border-b items-baseline"
+            >
+              <span
+                aria-hidden="true"
+                className="sm:col-span-1 font-display text-xs font-medium tabular-nums text-muted-foreground"
               >
-                <h3>
-                  <button
-                    type="button"
-                    id={`faq-trigger-${index}`}
-                    aria-expanded={isOpen}
-                    aria-controls={`faq-panel-${index}`}
-                    onClick={() => setOpenIndex(isOpen ? null : index)}
-                    className="flex w-full cursor-pointer items-start justify-between gap-6 rounded-sm py-5 text-left text-base font-medium tracking-[-0.01em] text-foreground focus-ring sm:text-lg md:py-6"
-                  >
-                    <span>{item.question}</span>
-                    <Plus
-                      className={`mt-0.5 h-5 w-5 shrink-0 text-primary transition-transform duration-200 ${
-                        isOpen ? "rotate-45" : ""
-                      }`}
-                      aria-hidden="true"
-                    />
-                  </button>
-                </h3>
-                <motion.div
-                  id={`faq-panel-${index}`}
-                  role="region"
-                  aria-labelledby={`faq-trigger-${index}`}
-                  aria-hidden={!isOpen}
-                  initial={false}
-                  animate={{ height: isOpen ? "auto" : 0, opacity: isOpen ? 1 : 0 }}
-                  transition={{ duration: reduceMotion ? 0 : 0.25, ease: "easeOut" }}
-                  className="overflow-hidden"
-                >
-                  <p className="max-w-2xl pb-5 pr-8 text-sm leading-relaxed text-muted-foreground sm:text-base md:pb-6">
-                    {item.answer}
-                  </p>
-                </motion.div>
-              </FadeIn>
-            )
-          })}
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <h3 className="sm:col-span-5 font-display font-medium tracking-[-0.02em] text-lg sm:text-xl leading-snug text-foreground">
+                {item.question}
+              </h3>
+              <p className="sm:col-span-6 text-sm sm:text-base leading-relaxed text-muted-foreground">
+                {item.answer}
+              </p>
+            </FadeIn>
+          ))}
         </div>
       </div>
     </section>

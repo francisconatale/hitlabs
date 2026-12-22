@@ -139,7 +139,11 @@
         "earnings": {
             "badge": "How much you can earn",
             "headline": "Clear commissions",
-            "tableHeaders": ["Type", "Your role", "Commission"],
+            "tableHeaders": [
+                "Type",
+                "Your role",
+                "Commission"
+            ],
             "rows": [
                 {
                     "type": "Assisted referral",
@@ -185,8 +189,14 @@
             "saleLabel": "Sale:",
             "saleAmount": "$300",
             "commissions": [
-                { "label": "15% Commission", "amount": "$45" },
-                { "label": "30% Commission", "amount": "$90" }
+                {
+                    "label": "15% Commission",
+                    "amount": "$45"
+                },
+                {
+                    "label": "30% Commission",
+                    "amount": "$90"
+                }
             ],
             "installmentsNote": "If the client pays in installments, the commission is paid proportionally."
         },
@@ -227,33 +237,22 @@
         "explore": "Explore Case Study"
     },
     "landing": {
-        "commitments": {
-            "title": "What you can expect",
-            "items": [
-                {
-                    "label": "Fixed budget",
-                    "detail": "Clear scope and agreed price before we start."
-                },
-                {
-                    "label": "First version in days",
-                    "detail": "A working prototype in days or a few weeks, depending on the project."
-                },
-                {
-                    "label": "Support after delivery",
-                    "detail": "We show you how to use it and stay available for improvements."
-                }
-            ]
-        },
         "faq": {
-            "title": "Frequently asked questions",
+            "title": "Everything on the table.",
+            "subtitle": "No dropdowns or hidden fine print. If you have another question, message us directly.",
+            "cta": "Chat on WhatsApp",
             "items": [
                 {
                     "question": "How much does a project cost?",
                     "answer": "It depends on what you need, but we always work with a fixed budget and clear scope before starting. Tell us the problem you want to solve and we tell you the cost and timeline."
                 },
                 {
+                    "question": "Do I have to pay monthly licenses or commissions?",
+                    "answer": "No. The software is built for your operation: no forced external licenses and 0% commission per order on your own delivery channel."
+                },
+                {
                     "question": "How long does the first version take?",
-                    "answer": "We build a first version in days or a few weeks depending on the project size, and refine it with your feedback until it actually works for you."
+                    "answer": "We build a first version in under 30 days — days or a few weeks depending on project size — and refine it with your feedback until it actually works for you."
                 },
                 {
                     "question": "Do you work with businesses that are just starting out?",
@@ -284,7 +283,7 @@
             "navWork": "Work",
             "navMessage": "Send a message",
             "navCall": "Book a discovery call",
-            "cardTitle": "2026 · Pura Sangre Studio",
+            "cardTitle": "2026 · Sangre Pura Studio",
             "cardBody": "We build custom management systems, web platforms and zero-fee delivery.",
             "cardLink": "View featured case",
             "introLeft": "Software Studio",
@@ -302,7 +301,7 @@
         "projectsSection": {
             "eyebrow": "Live projects",
             "headline": "Real software running in production",
-            "visit": "Visit project",
+            "visit": "View project",
             "featured": "Featured"
         },
         "caseStudy": {
@@ -311,31 +310,46 @@
             "scopeLabel": "SCOPE",
             "scopeValue": "Point of sale, delivery, inventory",
             "resultLabel": "IMPACT",
-            "resultValue": "0% order commissions · full control",
-            "cta": "READ THE CASE STUDY",
+            "resultValue": "0% order commission · own channel",
+            "cta": "View project",
             "previewTag": "COMMERCE PLATFORM · 2026",
             "previewTitle": "Checkout, inventory and orders in real time",
             "previewMetrics": [
-                { "label": "Direct channel", "value": "No middlemen" },
-                { "label": "Operations", "value": "Stock + Shifts + Delivery" },
-                { "label": "Launch", "value": "< 30 days" }
+                {
+                    "label": "Own channel",
+                    "value": "No middlemen"
+                },
+                {
+                    "label": "Order commission",
+                    "value": "0%"
+                },
+                {
+                    "label": "First version",
+                    "value": "Under 30 days"
+                }
             ]
         },
         "projects": [
             {
                 "name": "Zoka",
-                "description": "Management for a 3D printing workshop: stock, jobs and deliveries.",
-                "image": "/zoka-app.png"
+                "description": "Custom 3D-printing online store built around their brand, with a clear catalog and simple checkout flow.",
+                "image": "/zoka-mobile.png",
+                "device": "mobile",
+                "url": "https://zoka-vert.vercel.app/"
             },
             {
                 "name": "Bien Hecho",
                 "description": "PDF quotes and tracking for clients, jobs and payments.",
-                "image": "/bienhecho-landing/bienhecho_1.png"
+                "image": "/bienhecho-mobile.png",
+                "device": "mobile",
+                "url": "https://bienhecho.app"
             },
             {
                 "name": "Kioskito",
                 "description": "Point of sale for kiosks and shops: sales, stock, cash register and delivery.",
-                "image": "/kioskito-landing/landing_1.png"
+                "image": "/kioskito-desktop.png",
+                "device": "desktop",
+                "url": "https://kioskito.app"
             }
         ],
         "contact": {
@@ -344,14 +358,25 @@
             "orWrite": "Or write to us",
             "replyTime": "We reply within 24 hours.",
             "whoLabel": "Who’s writing?",
-            "whoOptions": ["Founder or owner", "On a product team", "Looking to collaborate"],
+            "whoOptions": [
+                "Founder or owner",
+                "On a product team",
+                "Looking to collaborate"
+            ],
             "introHello": "Hello, I’m",
             "namePlaceholder": "your name",
             "introReply": ". Reply to me at",
             "emailPlaceholder": "your email",
             "projectPlaceholder": "What you’re building, and when you’d like to launch",
             "forLabel": "What’s it for? Choose at least one.",
-            "forOptions": ["Custom software", "Management system", "Web platform", "Delivery", "Automation", "Not sure yet"],
+            "forOptions": [
+                "Custom software",
+                "Management system",
+                "Web platform",
+                "Delivery",
+                "Automation",
+                "Not sure yet"
+            ],
             "privacyNote": "We only use your details to reply to you.",
             "send": "Send",
             "sending": "Sending...",

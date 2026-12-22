@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import { motion } from "framer-motion"
-import { ArrowRight } from "lucide-react"
+import { ArrowRight, Instagram, Linkedin } from "lucide-react"
 import { TranslationDict } from "@/lib/i18n"
 import { FadeIn } from "@/components/motion-wrapper"
 
@@ -11,8 +11,8 @@ interface SiteFooterProps {
 }
 
 const socialLinks = [
-  { href: "https://instagram.com/hit_labs", label: "IG" },
-  { href: "https://linkedin.com/company/hitslabs", label: "LI" },
+  { href: "https://instagram.com/sangrepura.labs", label: "Instagram", icon: Instagram },
+  { href: "https://linkedin.com/company/hitslabs", label: "LinkedIn", icon: Linkedin },
 ]
 
 export function SiteFooter({ footerT }: SiteFooterProps) {
@@ -61,42 +61,65 @@ export function SiteFooter({ footerT }: SiteFooterProps) {
           delay={0.1}
           duration={0.7}
           yOffset={16}
-          className="mt-24 md:mt-32 pt-6 border-t border-border/70 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
+          className="mt-20 md:mt-28 pt-8 border-t border-border/70 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8"
         >
-          <button
-            type="button"
-            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-            aria-label="Volver arriba"
-            className="touch-target inline-flex items-start focus-ring rounded-sm cursor-pointer"
-          >
-            <span
-              aria-hidden="true"
-              className="block aspect-[3/2] h-12 md:h-14 bg-primary"
-              style={{
-                maskImage: "url('/sangrepura-bold.png')",
-                WebkitMaskImage: "url('/sangrepura-bold.png')",
-                maskSize: "contain",
-                WebkitMaskSize: "contain",
-                maskRepeat: "no-repeat",
-                WebkitMaskRepeat: "no-repeat",
-                maskPosition: "left center",
-                WebkitMaskPosition: "left center",
-              }}
-            />
-          </button>
+          <div className="flex items-center gap-4">
+            <button
+              type="button"
+              onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+              aria-label="Volver arriba"
+              className="touch-target inline-flex items-start focus-ring rounded-sm cursor-pointer mr-2"
+            >
+              <span
+                aria-hidden="true"
+                className="block aspect-[3/2] h-11 md:h-12 bg-primary"
+                style={{
+                  maskImage: "url('/sangrepura-bold.png')",
+                  WebkitMaskImage: "url('/sangrepura-bold.png')",
+                  maskSize: "contain",
+                  WebkitMaskSize: "contain",
+                  maskRepeat: "no-repeat",
+                  WebkitMaskRepeat: "no-repeat",
+                  maskPosition: "left center",
+                  WebkitMaskPosition: "left center",
+                }}
+              />
+            </button>
 
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs tracking-widest uppercase text-muted-foreground">
-            {socialLinks.map((social) => (
-              <a
-                key={social.label}
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="touch-target inline-flex items-center md:hover:text-foreground focus-ring rounded-sm transition-colors"
-              >
-                {social.label}
-              </a>
-            ))}
+            <div className="flex items-center gap-2.5">
+              {socialLinks.map((social) => {
+                const Icon = social.icon
+                return (
+                  <a
+                    key={social.label}
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={social.label}
+                    className="w-11 h-11 rounded-full border border-border flex items-center justify-center text-foreground/80 hover:text-foreground hover:border-foreground tap-press focus-ring transition-colors"
+                  >
+                    <Icon className="w-4 h-4" />
+                  </a>
+                )
+              })}
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href="/como-trabajamos"
+              className="inline-flex items-center justify-center rounded-full border border-border px-5 min-h-[44px] text-sm font-medium text-foreground hover:border-foreground tap-press focus-ring transition-colors"
+            >
+              Cómo trabajamos
+            </a>
+            <a
+              href="https://wa.me/5493468535148"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-6 min-h-[44px] text-sm font-medium tap-press focus-ring hover:opacity-90 transition-opacity"
+            >
+              Contactar
+            </a>
           </div>
         </FadeIn>
       </div>

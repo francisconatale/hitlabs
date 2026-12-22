@@ -14,7 +14,7 @@ const EASE_OUT = [0.22, 1, 0.36, 1] as const
 export function Hero({ heroT }: HeroProps) {
   return (
     <section className="relative w-full min-h-screen flex flex-col justify-end overflow-hidden bg-background pt-32 pb-16 md:pb-24">
-      {/* Top dithered clouds in Pura Sangre palette (Rojo sangre pastel, Cemento & Hueso) */}
+      {/* Top dithered clouds in Sangre Pura palette (Rojo sangre pastel, Cemento & Hueso) */}
       <motion.div
         initial={{ opacity: 0, scale: 1.04 }}
         animate={{ opacity: 1, scale: 1 }}

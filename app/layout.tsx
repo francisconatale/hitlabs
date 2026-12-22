@@ -26,24 +26,24 @@ const plusJakarta = Plus_Jakarta_Sans({
   variable: '--font-jakarta',
 })
 
-const siteTitle = `PURA SANGRE | ${dictionaries[defaultLocale].layout.titleSuffix}`
+const siteTitle = `SANGRE PURA | ${dictionaries[defaultLocale].layout.titleSuffix}`
 const siteDescription = dictionaries[defaultLocale].layout.description
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: siteTitle,
   description: siteDescription,
-  applicationName: 'PURA SANGRE',
+  applicationName: 'SANGRE PURA',
   verification: {
     google: 'HgfWs0opdYsJnLxJKTBmcg5x67klCbQf0ITXWpg52Ew',
   },
   appleWebApp: {
-    title: 'PURA SANGRE',
+    title: 'SANGRE PURA',
   },
   openGraph: {
     title: siteTitle,
     description: siteDescription,
-    siteName: 'PURA SANGRE',
+    siteName: 'SANGRE PURA',
     type: 'website',
     url: SITE_URL,
     locale: 'es_AR',
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'PURA SANGRE — Software a tu medida',
+        alt: 'SANGRE PURA — Software a tu medida',
       },
     ],
   },
@@ -83,7 +83,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Organization',
-              name: 'PURA SANGRE',
+              name: 'SANGRE PURA',
               url: SITE_URL,
               logo: `${SITE_URL}/web-app-manifest-512x512.png`,
               description: siteDescription,

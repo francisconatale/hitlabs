@@ -108,7 +108,7 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
             {navT.product}
           </a>
           <a
-            href="#servicios"
+            href="/como-trabajamos"
             className="touch-target inline-flex items-center md:hover:text-primary md:hover:underline underline-offset-4 md:hover:decoration-primary tap-surface focus-ring rounded-sm transition-colors"
           >
             {navT.features}

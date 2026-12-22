@@ -1,7 +1,7 @@
-import Image from "next/image"
-import { ArrowRight } from "lucide-react"
+import { ArrowRight, ArrowUpRight } from "lucide-react"
 import { TranslationDict } from "@/lib/i18n"
 import { FadeIn } from "@/components/motion-wrapper"
+import { ProjectDeviceMockup } from "@/components/project-device-mockup"
 
 interface StudioIntroProps {
   introT: TranslationDict["landing"]["intro"]
@@ -43,28 +43,59 @@ export function StudioIntro({ introT, ctaLabel, projects, projectsSectionT }: St
             </h2>
           </FadeIn>
 
-          <div className="mt-10 md:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
-            {projects.map((project, index) => (
-              <FadeIn key={project.name} delay={index * 0.1} duration={0.7} yOffset={24}>
-                <article className="group">
-                  <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-border bg-muted">
-                    <Image
-                      src={project.image}
-                      alt={`${project.name}: ${project.description}`}
-                      fill
-                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                      className="object-cover object-left-top motion-safe:transition-transform motion-safe:duration-500 motion-safe:ease-out motion-safe:md:group-hover:scale-[1.02]"
-                    />
-                  </div>
-                  <h3 className="mt-4 font-display font-medium tracking-[-0.02em] text-xl md:text-2xl text-foreground">
-                    {project.name}
-                  </h3>
-                  <p className="mt-1 text-sm text-muted-foreground leading-relaxed">
-                    {project.description}
-                  </p>
-                </article>
-              </FadeIn>
-            ))}
+          <div className="mt-10 md:mt-14 flex flex-col gap-8 md:gap-10">
+            {projects.map((project, index) => {
+              const isReversed = index % 2 === 1
+              const isDesktop = project.device === "desktop"
+              return (
+                <FadeIn key={project.name} delay={index * 0.08} duration={0.65} yOffset={20}>
+                  <article className="rounded-3xl border border-border bg-card text-foreground overflow-hidden">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+                      <div
+                        className={`${
+                          isDesktop ? "lg:col-span-5" : "lg:col-span-6"
+                        } p-8 sm:p-10 lg:p-14 flex flex-col justify-between gap-8 ${
+                          isReversed ? "lg:order-2" : "lg:order-1"
+                        }`}
+                      >
+                        <div>
+                          <span className="text-xs uppercase tracking-[0.16em] text-muted-foreground tabular-nums">
+                            {String(index + 1).padStart(2, "0")}
+                          </span>
+                          <h3 className="mt-3 font-display font-medium tracking-[-0.03em] text-2xl sm:text-3xl md:text-4xl leading-[1.08] text-foreground">
+                            {project.name}
+                          </h3>
+                          <p className="mt-4 text-sm sm:text-base text-muted-foreground leading-relaxed max-w-md">
+                            {project.description}
+                          </p>
+                        </div>
+
+                        <a
+                          href={project.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`${project.name} — ${projectsSectionT.visit}`}
+                          className="group link-editorial self-start gap-1.5 text-sm sm:text-base"
+                        >
+                          {projectsSectionT.visit}
+                          <ArrowUpRight
+                            className="h-4 w-4 transition-transform duration-150 motion-safe:md:group-hover:-translate-y-0.5 motion-safe:md:group-hover:translate-x-0.5"
+                            aria-hidden="true"
+                          />
+                        </a>
+                      </div>
+
+                      <ProjectDeviceMockup
+                        src={project.image}
+                        alt={`${project.name}: ${project.description}`}
+                        device={project.device}
+                        isReversed={isReversed}
+                      />
+                    </div>
+                  </article>
+                </FadeIn>
+              )
+            })}
           </div>
         </div>
       </div>

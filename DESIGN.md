@@ -1,4 +1,4 @@
-# Pura Sangre Design System
+# Sangre Pura Design System
 
 ## 1. Visual Anchor & Narrative
 
@@ -7,8 +7,8 @@ The entire site derives its grammar from the **Navbar** and **Hero**.
 - **Core idea**: *Character without noise.* Calm editorial paper warmed by analog print atmosphere, with punctual crimson conviction.
 - **Spatial metaphor (page arc)**:
   1. **Opening (`Navbar` + `Hero`)** — Atmospheric dithered print clouds (`hero-clouds.jpg`) dissolve from the top edge into solid **Hueso** ground. The brand mark and primary pill anchor the eye; typography breathes.
-  2. **Narrative (`StudioIntro`)** — Solid Hueso canvas, zero clutter and no separator hairlines. A single statement with a red highlight and CTA flows into the three main project cards (Zoka, Bien Hecho, Kioskito) as proof.
-  3. **FAQ (`FaqSection`)** — Hairline accordion on Hueso, direct voseo answers, no badges.
+  2. **Narrative (`StudioIntro`)** — Solid Hueso canvas, zero clutter and no separator hairlines. A single statement with a red highlight and CTA flows into alternating left/right split project cards (Zoka, Bien Hecho, Kioskito) with bottom-anchored mobile mockups as proof.
+  3. **FAQ (`FaqSection`)** — Always-open sticky split on Hueso: quiet heading and WhatsApp link stay anchored while numbered hairline Q&A rows scroll cleanly beside them, zero badges or accordions.
   4. **Closing (`SiteFooter`)** — The dithered clouds return full-bleed behind the closing headline and WhatsApp pill, dissolving into Hueso above a quiet meta row. A floating Rojo sangre button scrolls back to the top.
 
 Every section must feel printed on the same sheet of paper—never like a collage of unrelated SaaS blocks.
