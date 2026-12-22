@@ -14,11 +14,11 @@ export function ProcessSection({ featuresT }: ProcessSectionProps) {
 
   return (
     <section
-      id="servicios"
+      id="como-trabajamos"
       aria-labelledby="process-title"
       className="relative w-full scroll-mt-24 bg-background text-foreground py-20 md:py-28"
     >
-      <div className="w-full max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+      <div className="w-full max-w-screen-2xl mx-auto px-6 md:px-12 lg:px-16 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
         <div className="lg:col-span-5 lg:sticky lg:top-28">
           <h2
             id="process-title"

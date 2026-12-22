@@ -27,9 +27,7 @@ function navLinkClass(isActive: boolean) {
 export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
   const headerRef = useRef<HTMLElement>(null)
   const pathname = usePathname()
-  const [activeSection, setActiveSection] = useState<ActiveSection>(
-    pathname.startsWith("/como-trabajamos") ? "features" : "home",
-  )
+  const [activeSection, setActiveSection] = useState<ActiveSection>("home")
 
   useEffect(() => {
     const header = headerRef.current
@@ -38,24 +36,13 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
     let frameId = 0
 
     const updateActiveSection = () => {
-      if (pathname.startsWith("/como-trabajamos")) {
-        const contactEl = document.getElementById("home-contact")
-        const atBottom =
-          window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 40
-        if (atBottom || (contactEl && contactEl.getBoundingClientRect().top <= window.innerHeight * 0.55)) {
-          setActiveSection("contact")
-        } else {
-          setActiveSection("features")
-        }
-        return
-      }
-
       if (pathname !== "/") {
         setActiveSection("home")
         return
       }
 
       const contactEl = document.getElementById("home-contact")
+      const featuresEl = document.getElementById("como-trabajamos")
       const projectsEl = document.getElementById("proyectos")
       const atBottom =
         window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 40
@@ -65,6 +52,8 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
         (contactEl && contactEl.getBoundingClientRect().top <= window.innerHeight * 0.55)
       ) {
         setActiveSection("contact")
+      } else if (featuresEl && featuresEl.getBoundingClientRect().top <= 160) {
+        setActiveSection("features")
       } else if (projectsEl && projectsEl.getBoundingClientRect().top <= 160) {
         setActiveSection("proyectos")
       } else {
@@ -161,8 +150,8 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
             {navT.product}
           </Link>
           <Link
-            href="/como-trabajamos"
-            aria-current={activeSection === "features" ? "page" : undefined}
+            href="/#como-trabajamos"
+            aria-current={activeSection === "features" ? "location" : undefined}
             className={navLinkClass(activeSection === "features")}
           >
             {navT.features}

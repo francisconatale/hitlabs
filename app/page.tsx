@@ -1,6 +1,7 @@
 import { Navbar } from "@/components/navbar"
 import { Hero } from "@/components/hero"
 import { StudioIntro } from "@/components/studio-intro"
+import { ProcessSection } from "@/components/process-section"
 import { FaqSection } from "@/components/faq-section"
 import { CtaBanner } from "@/components/cta-banner"
 import { SiteFooter } from "@/components/site-footer"
@@ -24,8 +25,9 @@ export default async function HomePage() {
           projects={t.landing.projects}
           projectsSectionT={t.landing.projectsSection}
         />
-        <FaqSection faqT={t.landing.faq} />
+        <ProcessSection featuresT={t.features} />
         <CtaBanner ctaT={t.landing.ctaBanner} />
+        <FaqSection faqT={t.landing.faq} />
         <SiteFooter footerT={t.landing.footer} />
         <ScrollTopButton />
       </MotionProvider>
