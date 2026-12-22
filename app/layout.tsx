@@ -8,6 +8,7 @@ import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 import { LanguageProvider } from '@/components/language-provider'
 import { dictionaries, defaultLocale } from '@/lib/i18n'
+import { SITE_URL } from '@/lib/site'
 
 const instrumentSans = Instrument_Sans({
   subsets: ['latin'],
@@ -25,10 +26,14 @@ const plusJakarta = Plus_Jakarta_Sans({
   variable: '--font-jakarta',
 })
 
+const siteTitle = `PURA SANGRE | ${dictionaries[defaultLocale].layout.titleSuffix}`
+const siteDescription = dictionaries[defaultLocale].layout.description
+
 export const metadata: Metadata = {
-  metadataBase: new URL('https://purasangre.dev'),
-  title: `PURA SANGRE | ${dictionaries[defaultLocale].layout.titleSuffix}`,
-  description: dictionaries[defaultLocale].layout.description,
+  metadataBase: new URL(SITE_URL),
+  title: siteTitle,
+  description: siteDescription,
+  applicationName: 'PURA SANGRE',
   verification: {
     google: 'HgfWs0opdYsJnLxJKTBmcg5x67klCbQf0ITXWpg52Ew',
   },
@@ -36,22 +41,29 @@ export const metadata: Metadata = {
     title: 'PURA SANGRE',
   },
   openGraph: {
-    title: `PURA SANGRE | ${dictionaries[defaultLocale].layout.titleSuffix}`,
-    description: dictionaries[defaultLocale].layout.description,
+    title: siteTitle,
+    description: siteDescription,
     siteName: 'PURA SANGRE',
     type: 'website',
-    url: 'https://purasangre.dev',
+    url: SITE_URL,
+    locale: 'es_AR',
     images: [
       {
-        url: '/purasangre-logo.svg',
-        width: 1536,
-        height: 1024,
-        alt: 'PURA SANGRE',
+        url: '/og-image.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'PURA SANGRE — Software a tu medida',
       },
     ],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: siteTitle,
+    description: siteDescription,
+    images: ['/og-image.jpg'],
+  },
   alternates: {
-    canonical: 'https://purasangre.dev',
+    canonical: SITE_URL,
   },
 }
 
@@ -72,8 +84,13 @@ export default function RootLayout({
               '@context': 'https://schema.org',
               '@type': 'Organization',
               name: 'PURA SANGRE',
-              url: 'https://purasangre.dev',
-              logo: 'https://purasangre.dev/purasangre-logo.svg',
+              url: SITE_URL,
+              logo: `${SITE_URL}/web-app-manifest-512x512.png`,
+              description: siteDescription,
+              sameAs: [
+                'https://instagram.com/hit_labs',
+                'https://linkedin.com/company/hitslabs',
+              ],
             }),
           }}
         />
