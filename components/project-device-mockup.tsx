@@ -58,7 +58,7 @@ export function ProjectDeviceMockup({
                 alt={alt}
                 width={1600}
                 height={900}
-                sizes="(max-width: 1024px) 100vw, 720px"
+                sizes="(max-width: 1024px) 100vw, 850px"
                 className="w-full h-auto object-contain object-top block"
               />
             </div>
