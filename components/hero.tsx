@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import { motion } from "framer-motion"
-import { ArrowRight } from "lucide-react"
+import { ArrowDown, ArrowRight } from "lucide-react"
 import { TranslationDict } from "@/lib/i18n"
 
 interface HeroProps {
@@ -13,7 +13,7 @@ const EASE_OUT = [0.22, 1, 0.36, 1] as const
 
 export function Hero({ heroT }: HeroProps) {
   return (
-    <section className="relative w-full min-h-screen flex flex-col justify-end overflow-hidden bg-background pt-32 pb-16 md:pb-24">
+    <section className="relative w-full min-h-[100svh] flex flex-col justify-between overflow-hidden bg-background pt-28 sm:pt-32 pb-6 sm:pb-8 md:pb-10">
       {/* Top dithered clouds in Sangre Pura palette (Rojo sangre pastel, Cemento & Hueso) */}
       <motion.div
         initial={{ opacity: 0, scale: 1.04 }}
@@ -35,7 +35,7 @@ export function Hero({ heroT }: HeroProps) {
       </motion.div>
 
       {/* Main centered headline, value proposition & CTAs */}
-      <div className="relative z-10 w-full max-w-5xl mx-auto px-6 md:px-12 flex flex-col items-center text-center my-auto pt-12">
+      <div className="relative z-10 w-full max-w-5xl mx-auto px-6 md:px-12 flex flex-col items-center text-center my-auto pt-4 sm:pt-8 md:pt-12">
         <motion.h1
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -74,6 +74,19 @@ export function Hero({ heroT }: HeroProps) {
           </a>
         </motion.div>
       </div>
+
+      {/* Subtle scroll cue connecting Hero to StudioIntro */}
+      <motion.a
+        href="#studio-intro-title"
+        initial={{ opacity: 0, y: 8 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.7, delay: 0.55, ease: EASE_OUT }}
+        className="relative z-10 mx-auto mt-10 md:mt-6 inline-flex flex-col items-center gap-1.5 text-[11px] uppercase tracking-[0.18em] text-muted-foreground hover:text-foreground transition-colors focus-ring rounded-full px-3 py-1"
+      >
+        <span>{heroT.scrollToExplore}</span>
+        <span className="block w-px h-4 bg-border" aria-hidden="true" />
+        <ArrowDown className="w-3.5 h-3.5" aria-hidden="true" />
+      </motion.a>
     </section>
   )
 }

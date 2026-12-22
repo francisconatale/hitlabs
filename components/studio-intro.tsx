@@ -14,13 +14,13 @@ export function StudioIntro({ introT, ctaLabel, projects, projectsSectionT }: St
   return (
     <section
       aria-labelledby="studio-intro-title"
-      className="relative w-full bg-background text-foreground py-20 md:py-28"
+      className="relative w-full bg-background text-foreground pt-10 pb-16 sm:pt-14 sm:pb-20 md:py-24"
     >
       <div className="w-full max-w-7xl mx-auto px-6 md:px-12">
         <FadeIn duration={0.7} yOffset={24}>
           <h2
             id="studio-intro-title"
-            className="max-w-6xl font-display font-medium tracking-[-0.035em] text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.05] text-balance"
+            className="scroll-mt-24 max-w-6xl font-display font-medium tracking-[-0.035em] text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.05] text-balance"
           >
             {introT.statementStart}
             <span className="text-primary">{introT.statementHighlight}</span>
