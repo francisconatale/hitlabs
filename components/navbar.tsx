@@ -95,18 +95,18 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
           }}
           className="hidden md:flex items-center justify-self-center gap-8 text-sm md:text-base font-medium tracking-tight text-foreground/75 origin-center will-change-transform"
         >
-          <a
-            href="#"
+          <Link
+            href="/"
             className="link-editorial decoration-foreground/60 rounded-sm"
           >
             {navT.home}
-          </a>
-          <Link
-            href="/proyectos"
+          </Link>
+          <a
+            href="#proyectos"
             className="touch-target inline-flex items-center md:hover:text-primary md:hover:underline underline-offset-4 md:hover:decoration-primary tap-surface focus-ring rounded-sm transition-colors"
           >
             {navT.product}
-          </Link>
+          </a>
           <a
             href="#servicios"
             className="touch-target inline-flex items-center md:hover:text-primary md:hover:underline underline-offset-4 md:hover:decoration-primary tap-surface focus-ring rounded-sm transition-colors"

@@ -1,4 +1,7 @@
+"use client"
+
 import Image from "next/image"
+import { motion } from "framer-motion"
 import { ArrowRight } from "lucide-react"
 import { TranslationDict } from "@/lib/i18n"
 
@@ -6,11 +9,19 @@ interface HeroProps {
   heroT: TranslationDict["landing"]["hero"]
 }
 
+const EASE_OUT = [0.22, 1, 0.36, 1] as const
+
 export function Hero({ heroT }: HeroProps) {
   return (
     <section className="relative w-full min-h-screen flex flex-col justify-end overflow-hidden bg-background pt-32 pb-16 md:pb-24">
       {/* Top dithered clouds in Pura Sangre palette (Rojo sangre pastel, Cemento & Hueso) */}
-      <div className="absolute inset-x-0 top-0 h-[84vh] pointer-events-none overflow-hidden" aria-hidden="true">
+      <motion.div
+        initial={{ opacity: 0, scale: 1.04 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ duration: 1.1, ease: EASE_OUT }}
+        className="absolute inset-x-0 top-0 h-[84vh] pointer-events-none overflow-hidden"
+        aria-hidden="true"
+      >
         <Image
           src="/hero-clouds.jpg"
           alt=""
@@ -21,19 +32,34 @@ export function Hero({ heroT }: HeroProps) {
         />
         {/* Seamless fade into solid Hueso background behind headline */}
         <div className="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-background via-background/75 to-transparent" />
-      </div>
+      </motion.div>
 
       {/* Main centered headline, value proposition & CTAs */}
       <div className="relative z-10 w-full max-w-5xl mx-auto px-6 md:px-12 flex flex-col items-center text-center my-auto pt-12">
-        <h1 className="font-display font-medium tracking-tighter text-foreground text-5xl sm:text-7xl md:text-8xl leading-[0.85] max-w-4xl">
+        <motion.h1
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.15, ease: EASE_OUT }}
+          className="font-display font-medium tracking-tighter text-foreground text-5xl sm:text-7xl md:text-8xl leading-[0.85] max-w-4xl"
+        >
           {heroT.headline}
-        </h1>
+        </motion.h1>
 
-        <p className="mt-6 md:mt-8 max-w-xl text-sm sm:text-base md:text-lg leading-relaxed text-muted-foreground">
+        <motion.p
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.28, ease: EASE_OUT }}
+          className="mt-6 md:mt-8 max-w-xl text-sm sm:text-base md:text-lg leading-relaxed text-muted-foreground"
+        >
           {heroT.subheadline}
-        </p>
+        </motion.p>
 
-        <div className="mt-8 md:mt-10 flex flex-wrap items-center justify-center gap-x-7 gap-y-4">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.4, ease: EASE_OUT }}
+          className="mt-8 md:mt-10 flex flex-wrap items-center justify-center gap-x-7 gap-y-4"
+        >
           <a
             href="https://wa.me/5493468535148"
             target="_blank"
@@ -46,7 +72,7 @@ export function Hero({ heroT }: HeroProps) {
           <a href="#proyectos" className="link-editorial text-sm sm:text-base">
             {heroT.ctaSecondary}
           </a>
-        </div>
+        </motion.div>
       </div>
     </section>
   )

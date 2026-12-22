@@ -237,6 +237,23 @@
         "explore": "Ver Estudo de Caso"
     },
     "landing": {
+        "commitments": {
+            "title": "O que você pode esperar",
+            "items": [
+                {
+                    "label": "Orçamento fechado",
+                    "detail": "Escopo claro e preço acordado antes de começar."
+                },
+                {
+                    "label": "Primeira versão em dias",
+                    "detail": "Um protótipo funcional em dias ou poucas semanas, conforme o projeto."
+                },
+                {
+                    "label": "Suporte depois da entrega",
+                    "detail": "Mostramos como usar e seguimos disponíveis para melhorias."
+                }
+            ]
+        },
         "faq": {
             "title": "Perguntas frequentes",
             "items": [

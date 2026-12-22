@@ -227,6 +227,23 @@
         "explore": "Explore Case Study"
     },
     "landing": {
+        "commitments": {
+            "title": "What you can expect",
+            "items": [
+                {
+                    "label": "Fixed budget",
+                    "detail": "Clear scope and agreed price before we start."
+                },
+                {
+                    "label": "First version in days",
+                    "detail": "A working prototype in days or a few weeks, depending on the project."
+                },
+                {
+                    "label": "Support after delivery",
+                    "detail": "We show you how to use it and stay available for improvements."
+                }
+            ]
+        },
         "faq": {
             "title": "Frequently asked questions",
             "items": [
