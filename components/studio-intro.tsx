@@ -16,11 +16,11 @@ export function StudioIntro({ introT, ctaLabel, projects, projectsSectionT }: St
       aria-labelledby="studio-intro-title"
       className="relative w-full bg-background text-foreground pt-10 pb-16 sm:pt-14 sm:pb-20 md:py-24"
     >
-      <div className="w-full max-w-7xl mx-auto px-6 md:px-12">
+      <div className="w-full max-w-screen-2xl mx-auto px-6 md:px-12 lg:px-16">
         <FadeIn duration={0.7} yOffset={24}>
           <h2
             id="studio-intro-title"
-            className="scroll-mt-24 max-w-6xl font-display font-medium tracking-[-0.035em] text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.05] text-balance"
+            className="scroll-mt-24 max-w-7xl font-display font-medium tracking-[-0.035em] text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-[1.05] text-balance"
           >
             {introT.statementStart}
             <span className="text-primary">{introT.statementHighlight}</span>
@@ -35,37 +35,61 @@ export function StudioIntro({ introT, ctaLabel, projects, projectsSectionT }: St
           </a>
         </FadeIn>
 
-        <div id="proyectos" className="scroll-mt-24 mt-16 md:mt-24">
-          <FadeIn duration={0.7} yOffset={24}>
+        <div id="proyectos" className="scroll-mt-24 mt-24 sm:mt-28 md:mt-36">
+          <FadeIn
+            duration={0.7}
+            yOffset={24}
+            className="md:flex md:flex-col md:items-end md:text-right"
+          >
             <p className="eyebrow">{projectsSectionT.eyebrow}</p>
             <h2 className="mt-3 max-w-3xl font-display font-medium tracking-[-0.035em] text-3xl sm:text-4xl md:text-5xl leading-[1.05] text-balance">
               {projectsSectionT.headline}
             </h2>
           </FadeIn>
 
-          <div className="mt-10 md:mt-14 flex flex-col gap-8 md:gap-10">
+          <div className="mt-10 md:mt-14 grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8">
             {projects.map((project, index) => {
-              const isReversed = index % 2 === 1
               const isDesktop = project.device === "desktop"
+              const isReversed = !isDesktop && index % 2 === 1
               return (
-                <FadeIn key={project.name} delay={index * 0.08} duration={0.65} yOffset={20}>
-                  <article className="rounded-3xl border border-border bg-card text-foreground overflow-hidden">
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+                <FadeIn
+                  key={project.name}
+                  delay={index * 0.08}
+                  duration={0.65}
+                  yOffset={20}
+                  className={isDesktop ? "lg:col-span-2" : "h-full"}
+                >
+                  <article className="h-full rounded-3xl border border-border bg-card text-foreground overflow-hidden">
+                    <div
+                      className={`grid grid-cols-1 ${
+                        isDesktop
+                          ? "lg:grid-cols-12 gap-6 lg:gap-8"
+                          : "sm:grid-cols-12 gap-4"
+                      } items-stretch h-full`}
+                    >
                       <div
                         className={`${
-                          isDesktop ? "lg:col-span-5" : "lg:col-span-6"
-                        } p-8 sm:p-10 lg:p-14 flex flex-col justify-between gap-8 ${
-                          isReversed ? "lg:order-2" : "lg:order-1"
-                        }`}
+                          isDesktop
+                            ? "lg:col-span-5 p-8 sm:p-10 lg:p-14 gap-8"
+                            : `sm:col-span-6 p-7 sm:p-8 xl:p-10 gap-6 ${
+                                isReversed ? "sm:order-2" : "sm:order-1"
+                              }`
+                        } flex flex-col justify-between`}
                       >
                         <div>
                           <span className="text-xs uppercase tracking-[0.16em] text-muted-foreground tabular-nums">
                             {String(index + 1).padStart(2, "0")}
                           </span>
-                          <h3 className="mt-3 font-display font-medium tracking-[-0.03em] text-2xl sm:text-3xl md:text-4xl leading-[1.08] text-foreground">
+                          <h3
+                            className={`mt-3 font-display font-medium tracking-[-0.03em] leading-[1.08] text-foreground ${
+                              isDesktop
+                                ? "text-2xl sm:text-3xl md:text-4xl"
+                                : "text-2xl sm:text-3xl"
+                            }`}
+                          >
                             {project.name}
                           </h3>
-                          <p className="mt-4 text-sm sm:text-base text-muted-foreground leading-relaxed max-w-md">
+                          <p className="mt-3 sm:mt-4 text-sm sm:text-base text-muted-foreground leading-relaxed max-w-md">
                             {project.description}
                           </p>
                         </div>
@@ -90,6 +114,7 @@ export function StudioIntro({ introT, ctaLabel, projects, projectsSectionT }: St
                         alt={`${project.name}: ${project.description}`}
                         device={project.device}
                         isReversed={isReversed}
+                        compact={!isDesktop}
                       />
                     </div>
                   </article>

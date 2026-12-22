@@ -25,7 +25,7 @@ export default async function HomePage() {
           projectsSectionT={t.landing.projectsSection}
         />
         <FaqSection faqT={t.landing.faq} />
-        <CtaBanner />
+        <CtaBanner ctaT={t.landing.ctaBanner} />
         <SiteFooter footerT={t.landing.footer} />
         <ScrollTopButton />
       </MotionProvider>

@@ -16,7 +16,7 @@ export default async function ComoTrabajamosPage() {
       <MotionProvider>
         <Navbar navT={t.navbar} commonT={t.common} currentLocale={locale} />
         <ProcessSection featuresT={t.features} />
-        <CtaBanner />
+        <CtaBanner ctaT={t.landing.ctaBanner} />
         <SiteFooter footerT={t.landing.footer} />
         <ScrollTopButton />
       </MotionProvider>

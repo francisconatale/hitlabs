@@ -268,9 +268,17 @@
                 }
             ]
         },
+        "ctaBanner": {
+            "ariaLabel": "Direct contact",
+            "headline": "Tell us what you need to solve and we'll put together a first version in days.",
+            "cta": "Tell us your problem"
+        },
         "footer": {
             "headline": "Tell us what you need and we build it.",
-            "cta": "Write to us"
+            "cta": "Write to us",
+            "backToTop": "Back to top",
+            "howWeWork": "How we work",
+            "contact": "Contact"
         },
         "intro": {
             "eyebrow": "What we do",

@@ -35,12 +35,12 @@ export function Hero({ heroT }: HeroProps) {
       </motion.div>
 
       {/* Main centered headline, value proposition & CTAs */}
-      <div className="relative z-10 w-full max-w-5xl mx-auto px-6 md:px-12 flex flex-col items-center text-center my-auto pt-4 sm:pt-8 md:pt-12">
+      <div className="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-12 lg:px-16 flex flex-col items-center text-center my-auto pt-4 sm:pt-8 md:pt-12">
         <motion.h1
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.15, ease: EASE_OUT }}
-          className="font-display font-medium tracking-tighter text-foreground text-5xl sm:text-7xl md:text-8xl leading-[0.85] max-w-4xl"
+          className="font-display font-medium tracking-tighter text-foreground text-5xl sm:text-7xl md:text-8xl leading-[0.85] max-w-5xl"
         >
           {heroT.headline}
         </motion.h1>

@@ -14,7 +14,7 @@ export function FaqSection({ faqT }: FaqSectionProps) {
       aria-labelledby="faq-title"
       className="relative w-full bg-background text-foreground py-20 md:py-28"
     >
-      <div className="w-full max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+      <div className="w-full max-w-screen-2xl mx-auto px-6 md:px-12 lg:px-16 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
         <FadeIn
           duration={0.7}
           yOffset={24}

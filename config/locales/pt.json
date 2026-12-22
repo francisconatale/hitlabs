@@ -268,9 +268,17 @@
                 }
             ]
         },
+        "ctaBanner": {
+            "ariaLabel": "Contato direto",
+            "headline": "Conte o que você precisa resolver e montamos uma primeira versão em poucos dias.",
+            "cta": "Conte seu problema"
+        },
         "footer": {
             "headline": "Você conta o que precisa e nós construímos.",
-            "cta": "Escreva para nós"
+            "cta": "Escreva para nós",
+            "backToTop": "Voltar ao topo",
+            "howWeWork": "Como trabalhamos",
+            "contact": "Contato"
         },
         "intro": {
             "eyebrow": "O que fazemos",
