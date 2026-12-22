@@ -1,7 +1,8 @@
 "use client"
 
-import { useEffect, useRef } from "react"
+import { useEffect, useRef, useState } from "react"
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { LanguageSwitcher } from "./language-switcher"
 import { TranslationDict, Locale } from "@/lib/i18n"
 
@@ -13,8 +14,22 @@ interface NavbarProps {
 
 const SHRINK_DISTANCE = 140
 
+type ActiveSection = "home" | "proyectos" | "features" | "contact"
+
+function navLinkClass(isActive: boolean) {
+  return `touch-target inline-flex items-center underline-offset-4 tap-surface focus-ring rounded-sm transition-colors ${
+    isActive
+      ? "text-primary underline decoration-primary"
+      : "text-foreground/75 md:hover:text-primary md:hover:underline md:hover:decoration-primary"
+  }`
+}
+
 export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
   const headerRef = useRef<HTMLElement>(null)
+  const pathname = usePathname()
+  const [activeSection, setActiveSection] = useState<ActiveSection>(
+    pathname.startsWith("/como-trabajamos") ? "features" : "home",
+  )
 
   useEffect(() => {
     const header = headerRef.current
@@ -22,11 +37,47 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
 
     let frameId = 0
 
+    const updateActiveSection = () => {
+      if (pathname.startsWith("/como-trabajamos")) {
+        const contactEl = document.getElementById("home-contact")
+        const atBottom =
+          window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 40
+        if (atBottom || (contactEl && contactEl.getBoundingClientRect().top <= window.innerHeight * 0.55)) {
+          setActiveSection("contact")
+        } else {
+          setActiveSection("features")
+        }
+        return
+      }
+
+      if (pathname !== "/") {
+        setActiveSection("home")
+        return
+      }
+
+      const contactEl = document.getElementById("home-contact")
+      const projectsEl = document.getElementById("proyectos")
+      const atBottom =
+        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 40
+
+      if (
+        atBottom ||
+        (contactEl && contactEl.getBoundingClientRect().top <= window.innerHeight * 0.55)
+      ) {
+        setActiveSection("contact")
+      } else if (projectsEl && projectsEl.getBoundingClientRect().top <= 160) {
+        setActiveSection("proyectos")
+      } else {
+        setActiveSection("home")
+      }
+    }
+
     const applyProgress = () => {
       frameId = 0
       const progress = Math.min(Math.max(window.scrollY / SHRINK_DISTANCE, 0), 1)
       header.style.setProperty("--nav-progress", progress.toFixed(3))
       header.dataset.scrolled = progress > 0.05 ? "true" : "false"
+      updateActiveSection()
     }
 
     const handleScroll = () => {
@@ -41,7 +92,7 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
       window.removeEventListener("scroll", handleScroll)
       if (frameId) window.cancelAnimationFrame(frameId)
     }
-  }, [])
+  }, [pathname])
 
   return (
     <header
@@ -93,26 +144,29 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
           style={{
             transform: "scale(calc(1 - var(--nav-progress) * 0.06))",
           }}
-          className="hidden md:flex items-center justify-self-center gap-8 text-sm md:text-base font-medium tracking-tight text-foreground/75 origin-center will-change-transform"
+          className="hidden md:flex items-center justify-self-center gap-8 text-sm md:text-base font-medium tracking-tight origin-center will-change-transform"
         >
           <Link
             href="/"
-            className="link-editorial decoration-foreground/60 rounded-sm"
+            aria-current={activeSection === "home" ? "page" : undefined}
+            className={navLinkClass(activeSection === "home")}
           >
             {navT.home}
           </Link>
-          <a
-            href="#proyectos"
-            className="touch-target inline-flex items-center md:hover:text-primary md:hover:underline underline-offset-4 md:hover:decoration-primary tap-surface focus-ring rounded-sm transition-colors"
+          <Link
+            href="/#proyectos"
+            aria-current={activeSection === "proyectos" ? "location" : undefined}
+            className={navLinkClass(activeSection === "proyectos")}
           >
             {navT.product}
-          </a>
-          <a
+          </Link>
+          <Link
             href="/como-trabajamos"
-            className="touch-target inline-flex items-center md:hover:text-primary md:hover:underline underline-offset-4 md:hover:decoration-primary tap-surface focus-ring rounded-sm transition-colors"
+            aria-current={activeSection === "features" ? "page" : undefined}
+            className={navLinkClass(activeSection === "features")}
           >
             {navT.features}
-          </a>
+          </Link>
         </nav>
 
         {/* Right: Subtle underlined contact link + language switcher */}
@@ -124,7 +178,8 @@ export function Navbar({ navT, commonT, currentLocale }: NavbarProps) {
         >
           <a
             href="#home-contact"
-            className="link-editorial decoration-foreground/60 rounded-sm"
+            aria-current={activeSection === "contact" ? "location" : undefined}
+            className={navLinkClass(activeSection === "contact")}
           >
             {commonT.contact}
           </a>
