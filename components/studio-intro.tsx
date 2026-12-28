@@ -101,7 +101,7 @@ export function StudioIntro({
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`${project.name} — ${projectsSectionT.visit}`}
-                          className="group link-editorial self-start gap-1.5 text-sm sm:text-base"
+                          className="group link-editorial-primary self-start gap-1.5 text-sm sm:text-base"
                         >
                           {projectsSectionT.visit}
                           <ArrowUpRight

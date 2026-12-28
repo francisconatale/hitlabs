@@ -212,7 +212,7 @@ function SplitAlternatingVariant() {
 
                 <a
                   href="#home-contact"
-                  className="group link-editorial self-start gap-1.5 text-sm sm:text-base"
+                  className="group link-editorial-primary self-start gap-1.5 text-sm sm:text-base"
                 >
                   Ver proyecto
                   <ArrowUpRight
@@ -260,7 +260,7 @@ function SplitCardCopy({
 
       <a
         href="#home-contact"
-        className="group link-editorial self-start gap-1.5 text-sm sm:text-base"
+        className="group link-editorial-primary self-start gap-1.5 text-sm sm:text-base"
       >
         Ver proyecto
         <ArrowUpRight
@@ -451,7 +451,7 @@ function SplitFullBottomVariant() {
 
               <a
                 href="#home-contact"
-                className="group link-editorial self-start md:self-end shrink-0 gap-1.5 text-sm sm:text-base"
+                className="group link-editorial-primary self-start md:self-end shrink-0 gap-1.5 text-sm sm:text-base"
               >
                 Ver proyecto
                 <ArrowUpRight

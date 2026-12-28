@@ -279,6 +279,33 @@
   }
 }
 
+@utility link-editorial-primary {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-target);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  color: var(--primary);
+  text-decoration-line: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: color-mix(in srgb, var(--primary) 55%, transparent);
+  transition-property: color, text-decoration-color, background-color;
+  transition-duration: var(--press-duration);
+  transition-timing-function: ease-out;
+  &:active:not(:disabled) {
+    background-color: var(--tap-surface);
+  }
+  &:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--focus-ring-color);
+  }
+  @media (min-width: 768px) {
+    &:hover:not(:disabled) {
+      text-decoration-color: var(--primary);
+    }
+  }
+}
+
 @utility chip-editorial {
   display: inline-flex;
   align-items: center;

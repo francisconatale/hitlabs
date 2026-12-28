@@ -28,7 +28,7 @@ export function CaseStudySection({ caseStudyT }: CaseStudySectionProps) {
                   href="https://kioskito.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group link-editorial mt-6 text-sm sm:text-base gap-2"
+                  className="group link-editorial-primary mt-6 text-sm sm:text-base gap-2"
                 >
                   {caseStudyT.cta}
                   <ArrowUpRight
