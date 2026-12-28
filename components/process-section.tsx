@@ -37,7 +37,7 @@ export function ProcessSection({ featuresT }: ProcessSectionProps) {
           >
             {featuresT.headline}
           </h2>
-          <p className="mt-4 text-base sm:text-lg text-muted-foreground leading-relaxed text-balance">
+          <p className="mt-4 text-lg sm:text-xl text-muted-foreground leading-relaxed text-balance">
             {featuresT.subtitle}
           </p>
         </FadeIn>

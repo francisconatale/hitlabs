@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { ArrowUpRight, ChevronDown } from "lucide-react"
+import { ChevronDown } from "lucide-react"
 import { AnimatePresence, motion } from "framer-motion"
 import { TranslationDict } from "@/lib/i18n"
 import { FadeIn } from "@/components/motion-wrapper"
@@ -9,8 +9,6 @@ import { FadeIn } from "@/components/motion-wrapper"
 interface FaqSectionProps {
   faqT: TranslationDict["landing"]["faq"]
 }
-
-const WHATSAPP_URL = "https://wa.me/5493468535148"
 
 export function FaqSection({ faqT }: FaqSectionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(null)
@@ -28,7 +26,7 @@ export function FaqSection({ faqT }: FaqSectionProps) {
           >
             {faqT.title}
           </h2>
-          <p className="mt-4 text-sm sm:text-base text-muted-foreground leading-relaxed text-balance">
+          <p className="mt-4 text-base sm:text-lg text-muted-foreground leading-relaxed text-balance">
             {faqT.subtitle}
           </p>
         </FadeIn>
@@ -96,21 +94,6 @@ export function FaqSection({ faqT }: FaqSectionProps) {
               </FadeIn>
             )
           })}
-        </div>
-
-        <div className="mt-8 text-center">
-          <a
-            href={WHATSAPP_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group link-editorial gap-1.5 text-sm sm:text-base"
-          >
-            {faqT.cta}
-            <ArrowUpRight
-              className="w-4 h-4 transition-transform md:group-hover:translate-x-0.5 md:group-hover:-translate-y-0.5"
-              aria-hidden="true"
-            />
-          </a>
         </div>
       </div>
     </section>

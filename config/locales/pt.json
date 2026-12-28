@@ -77,20 +77,20 @@
     "features": {
         "badge": "Como trabalhamos",
         "headline": "Como levamos sua ideia para produção",
-        "subtitle": "Um processo claro em três etapas, com escopo fechado, entregas semanais e sem surpresas.",
+        "subtitle": "Três passos claros para destravar sua operação hoje e acompanhar você quando seu negócio mudar.",
         "cta": "Vamos conversar",
         "steps": [
             {
-                "title": "Levantamento inicial",
-                "description": "Analisamos seu problema e definimos um escopo fechado adequado ao seu orçamento."
+                "title": "Vemos o que trava você",
+                "description": "Se você está começando do zero ou já tem um sistema que dá dor de cabeça, identificamos o que resolver primeiro."
             },
             {
-                "title": "Protótipo em dias",
-                "description": "Você vê uma primeira versão funcional em dias para validar o rumo antes de escalar."
+                "title": "Fazemos sob medida",
+                "description": "Montamos exatamente o que sua equipe precisa usar no dia a dia, sem enrolação nem funções sobrando."
             },
             {
-                "title": "Entregas e escala",
-                "description": "Avançamos com entregas semanais e uma base pronta para crescer com seu negócio."
+                "title": "Você nunca fica sozinho",
+                "description": "Cuidamos para que tudo continue funcionando e fazemos as mudanças que seu negócio pedir."
             }
         ]
     },
@@ -245,16 +245,16 @@
                     "answer": "Trabalhamos com orçamento fechado e escopo claro antes de começar. Você conta o que precisa, definimos uma primeira versão enxuta para o seu momento e combinamos pagamentos por etapas, sem surpresas."
                 },
                 {
-                    "question": "O código é meu ou fico preso a uma assinatura?",
-                    "answer": "O código e a infraestrutura ficam no seu nome. Não cobramos licenças mensais nem comissões por venda: você paga apenas seu domínio e hospedagem quando aplicável."
+                    "question": "O sistema fica no meu nome ou fico preso a uma assinatura?",
+                    "answer": "Tudo o que construímos fica 100% no seu nome, sem aluguéis obrigatórios nem comissões por venda. À parte, se quiser tranquilidade, pode contar com nosso acompanhamento mensal para cuidarmos de qualquer ajuste ou melhoria."
                 },
                 {
                     "question": "Dá para conectar com as ferramentas que já uso?",
-                    "answer": "Sim. Integramos com o que você já usa no dia a dia —planilhas, WhatsApp, faturamento, estoque ou meios de pagamento— para não digitar dados duas vezes."
+                    "answer": "Sim. Conectamos tudo ao que você já usa todo dia —planilhas, WhatsApp, faturamento, estoque ou meios de pagamento— para parar de copiar dados à mão."
                 },
                 {
-                    "question": "O que acontece depois da entrega?",
-                    "answer": "Deixamos tudo rodando em produção, mostramos para sua equipe como usar e seguimos disponíveis para suporte, ajustes ou novas funções conforme seu negócio cresce."
+                    "question": "O que acontece se meu negócio mudar amanhã ou eu precisar de suporte?",
+                    "answer": "Com nosso acompanhamento mensal, garantimos que seu negócio nunca pare: diante de qualquer problema ou mudança necessária, você chama a gente e resolvemos sem precisar sair procurando programadores."
                 }
             ]
         },
@@ -272,9 +272,9 @@
         },
         "intro": {
             "eyebrow": "O que fazemos",
-            "statementStart": "Software sob medida para empreendedores e comércios: ",
-            "statementHighlight": "loja online, portfólios, pontos de venda, automações e IA conectada às suas ferramentas",
-            "statementEnd": ". Você conta o que precisa e nós construímos."
+            "statementStart": "Software sob medida para qualquer negócio ou empresa: ",
+            "statementHighlight": "pare de perder tempo em tarefas manuais, organize sua operação e tenha uma equipe pronta para responder",
+            "statementEnd": " sempre que seu negócio precisar mudar."
         },
         "hero": {
             "studioLocations": "Córdoba · Buenos Aires · Latam",
@@ -282,12 +282,12 @@
             "navMessage": "Enviar mensagem",
             "navCall": "Agendar chamada",
             "cardTitle": "2026 · Sangre Pura Studio",
-            "cardBody": "Construímos sistemas de gestão, plataformas web e delivery sem comissões.",
+            "cardBody": "Software sob medida para organizar seu negócio e nada parar.",
             "cardLink": "Ver caso em destaque",
             "introLeft": "Estúdio de Software",
             "introRight": "Engenharia sob medida",
             "headline": "Entendemos o seu problema, nós resolvemos",
-            "subheadline": "Software sob medida, sistemas de gestão e plataformas web para PMEs e comércios. Você paga apenas pelo que sua operação precisa.",
+            "subheadline": "Criamos o software que seu negócio precisa e cuidamos para que ele nunca pare. Organizamos o que você já tem ou montamos o que falta.",
             "ctaPrimary": "Conte seu problema",
             "ctaSecondary": "Ver projetos",
             "scrollToExplore": "Role para explorar",

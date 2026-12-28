@@ -77,20 +77,20 @@
     "features": {
         "badge": "How we work",
         "headline": "How we take your idea to production",
-        "subtitle": "A clear, three-step process with fixed scope, weekly deliveries, and zero surprises.",
+        "subtitle": "Three clear steps to unblock your operation today and back you up as your business evolves.",
         "cta": "Let's talk",
         "steps": [
             {
-                "title": "Initial discovery",
-                "description": "We analyze your problem and define a fixed scope that fits your budget."
+                "title": "We find what slows you down",
+                "description": "Whether you are starting from scratch or stuck with a frustrating system, we pinpoint what to solve first."
             },
             {
-                "title": "Rapid prototype",
-                "description": "You see a working first version in days to validate the direction before scaling."
+                "title": "Built to fit your team",
+                "description": "We build exactly what your team needs every day, with no clutter or unnecessary features."
             },
             {
-                "title": "Weekly delivery & scale",
-                "description": "Weekly releases with a closed budget, built ready to grow with your business."
+                "title": "You are never on your own",
+                "description": "We keep everything running smoothly and handle every change your business asks for."
             }
         ]
     },
@@ -245,16 +245,16 @@
                     "answer": "We work with a fixed budget and clear scope before starting. You tell us what you need, we define a focused first version for your stage, and agree on milestone-based payments with no surprises."
                 },
                 {
-                    "question": "Do I own the code or am I locked into a subscription?",
-                    "answer": "Both the code and infrastructure stay under your name. We do not charge monthly software licenses or sales commissions—you only cover your domain and hosting when needed."
+                    "question": "Is the system mine or am I locked into a subscription?",
+                    "answer": "Everything we build is 100% yours, with no forced rentals or sales commissions. Separately, if you want peace of mind, you can join our monthly support plan so we handle any tweaks or improvements."
                 },
                 {
                     "question": "Can it connect with the tools I already use?",
-                    "answer": "Yes. We integrate with the tools you already rely on—spreadsheets, WhatsApp, billing, inventory, or payment gateways—so you never have to enter data twice."
+                    "answer": "Yes. We connect everything with what you already use every day—spreadsheets, WhatsApp, billing, inventory, or payments—so you stop copying data by hand."
                 },
                 {
-                    "question": "What happens after delivery?",
-                    "answer": "We leave everything running in production, walk your team through how to use it, and remain available for support, tweaks, or new features as your business grows."
+                    "question": "What happens if my business changes or I need support later?",
+                    "answer": "With our monthly support plan, we make sure your business never stalls: whenever an issue pops up or you need a change, you message us and we handle it without you having to hunt for developers."
                 }
             ]
         },
@@ -272,9 +272,9 @@
         },
         "intro": {
             "eyebrow": "What we do",
-            "statementStart": "Custom software for entrepreneurs and businesses: ",
-            "statementHighlight": "online stores, portfolios, points of sale, automations and AI connected to your tools",
-            "statementEnd": ". Tell us what you need and we build it."
+            "statementStart": "Custom software for any business or company: ",
+            "statementHighlight": "stop wasting hours on manual work, organize your operation, and have a team ready to respond",
+            "statementEnd": " whenever your business needs to adapt."
         },
         "hero": {
             "studioLocations": "Córdoba · Buenos Aires · Latam",
@@ -282,12 +282,12 @@
             "navMessage": "Send a message",
             "navCall": "Book a discovery call",
             "cardTitle": "2026 · Sangre Pura Studio",
-            "cardBody": "We build custom management systems, web platforms and zero-fee delivery.",
+            "cardBody": "Custom software to organize your business and keep things moving.",
             "cardLink": "View featured case",
             "introLeft": "Software Studio",
             "introRight": "Engineering built to fit",
             "headline": "We understand your problem, we solve it",
-            "subheadline": "Custom software, management systems and web platforms for SMBs and retail. You only pay for what your operation actually needs.",
+            "subheadline": "We build the software your business needs and make sure it never slows you down. We fix what you already have or build what you are missing.",
             "ctaPrimary": "Tell us your problem",
             "ctaSecondary": "View projects",
             "scrollToExplore": "Scroll to explore",

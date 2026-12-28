@@ -51,7 +51,7 @@ export function Hero({ heroT }: HeroProps) {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.28, ease: EASE_OUT }}
-          className="mt-6 md:mt-8 max-w-xl text-sm sm:text-base md:text-lg leading-relaxed text-muted-foreground"
+          className="mt-6 md:mt-8 max-w-xl text-base sm:text-lg md:text-xl leading-relaxed text-muted-foreground"
         >
           {heroT.subheadline}
         </motion.p>

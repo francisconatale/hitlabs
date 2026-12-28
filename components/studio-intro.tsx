@@ -10,7 +10,12 @@ interface StudioIntroProps {
   projectsSectionT: TranslationDict["landing"]["projectsSection"]
 }
 
-export function StudioIntro({ introT, ctaLabel, projects, projectsSectionT }: StudioIntroProps) {
+export function StudioIntro({
+  introT,
+  ctaLabel,
+  projects,
+  projectsSectionT,
+}: StudioIntroProps) {
   return (
     <section
       aria-labelledby="studio-intro-title"
@@ -77,11 +82,8 @@ export function StudioIntro({ introT, ctaLabel, projects, projectsSectionT }: St
                         } flex flex-col justify-between`}
                       >
                         <div>
-                          <span className="text-xs uppercase tracking-[0.16em] text-muted-foreground tabular-nums">
-                            {String(index + 1).padStart(2, "0")}
-                          </span>
                           <h3
-                            className={`mt-3 font-display font-medium tracking-[-0.03em] leading-[1.08] text-foreground ${
+                            className={`font-display font-medium tracking-[-0.03em] leading-[1.08] text-foreground ${
                               isDesktop
                                 ? "text-2xl sm:text-3xl md:text-4xl"
                                 : "text-2xl sm:text-3xl"
