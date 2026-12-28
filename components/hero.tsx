@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import { motion } from "framer-motion"
-import { ArrowDown, ArrowRight } from "lucide-react"
+import { ArrowRight } from "lucide-react"
 import { TranslationDict } from "@/lib/i18n"
 
 interface HeroProps {
@@ -86,8 +86,21 @@ export function Hero({ heroT }: HeroProps) {
         className="relative z-10 mx-auto mt-10 md:mt-6 inline-flex flex-col items-center gap-1.5 text-[11px] uppercase tracking-[0.18em] text-muted-foreground hover:text-foreground transition-colors focus-ring rounded-full px-3 py-1"
       >
         <span>{heroT.scrollToExplore}</span>
-        <span className="block w-px h-4 bg-border" aria-hidden="true" />
-        <ArrowDown className="w-3.5 h-3.5" aria-hidden="true" />
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          strokeWidth={1.5}
+          stroke="currentColor"
+          className="w-5 h-5"
+          aria-hidden="true"
+        >
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3"
+          />
+        </svg>
       </motion.a>
     </section>
   )

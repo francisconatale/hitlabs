@@ -77,24 +77,22 @@
     "features": {
         "badge": "Cómo trabajamos",
         "headline": "Cómo pasamos de tu idea a producción",
-        "items": {
-            "fast": {
+        "subtitle": "Un proceso claro en tres etapas, con alcance cerrado, entregas semanales y sin sorpresas.",
+        "cta": "Hablemos",
+        "steps": [
+            {
                 "title": "Relevamiento inicial",
-                "description": "Analizamos tu problema y definimos un alcance acorde a tu presupuesto."
+                "description": "Analizamos tu problema y definimos un alcance cerrado acorde a tu presupuesto."
             },
-            "security": {
-                "title": "Prototipo rápido",
-                "description": "Ves una primera versión en días para validar el rumbo antes de escalar."
+            {
+                "title": "Prototipo en días",
+                "description": "Ves una primera versión funcional en días para validar el rumbo antes de escalar."
             },
-            "global": {
-                "title": "Avance transparente",
-                "description": "Entregas semanales y presupuesto cerrado, sin sorpresas en el camino."
-            },
-            "analytics": {
-                "title": "Crecimiento a medida",
-                "description": "Tu software queda listo para sumar nuevas funciones cuando tu negocio crezca."
+            {
+                "title": "Entregas y escala",
+                "description": "Avanzamos con entregas semanales y una base lista para crecer con tu negocio."
             }
-        }
+        ]
     },
     "socialProof": {
         "badge": "En números",
@@ -238,33 +236,25 @@
     },
     "landing": {
         "faq": {
-            "title": "Todo sobre la mesa.",
-            "subtitle": "Sin desplegables ni cosas escondidas. Si te queda otra pregunta, escribinos directo.",
+            "title": "Lo que necesitás saber antes de empezar.",
+            "subtitle": "Presupuestos, tiempos, propiedad del código y cómo trabajamos semana a semana.",
             "cta": "Hablar por WhatsApp",
             "items": [
                 {
-                    "question": "¿Cuánto cuesta un proyecto?",
-                    "answer": "Depende de lo que necesites, pero siempre trabajamos con presupuesto cerrado y alcance claro antes de arrancar. Nos contás qué problema querés resolver y te decimos cuánto sale y en cuánto tiempo."
+                    "question": "¿Cuánto cuesta un proyecto y cómo se paga?",
+                    "answer": "Trabajamos con presupuesto cerrado y alcance claro antes de arrancar. Nos contás qué necesitás, definimos una primera versión acotada a tu momento y te pasamos costo y forma de pago por hitos, sin sorpresas."
                 },
                 {
-                    "question": "¿Tengo que pagar licencias mensuales o comisiones?",
-                    "answer": "No. El software es para tu operación: sin licencias externas forzadas y con 0% de comisión por pedido en tu canal propio de delivery."
+                    "question": "¿El código es mío o quedo atado a una suscripción?",
+                    "answer": "El código y la infraestructura quedan a tu nombre. No cobramos licencias mensuales ni comisiones por venta: solo pagás tu dominio y hosting si corresponde, sin quedar atado a nosotros."
                 },
                 {
-                    "question": "¿Cuánto tarda la primera versión?",
-                    "answer": "Armamos una primera versión en menos de 30 días — días o pocas semanas según el tamaño del proyecto — y la vamos ajustando con tu feedback hasta que te sirva de verdad."
-                },
-                {
-                    "question": "¿Trabajan con emprendimientos que recién arrancan?",
-                    "answer": "Sí. Adaptamos la solución y el presupuesto al momento de tu negocio, desde una tienda online o un portfolio hasta un punto de venta más completo."
-                },
-                {
-                    "question": "¿Cómo conectan la IA a mis herramientas?",
-                    "answer": "Integramos automatizaciones e IA con las herramientas que ya usás (planillas, mensajes, facturación, stock) para que no cargues los datos dos veces ni dependas de procesos manuales."
+                    "question": "¿Se puede conectar con las herramientas que ya uso?",
+                    "answer": "Sí. Integramos el sistema con lo que ya usás todos los días —planillas, WhatsApp, facturación, stock o pasarelas de pago— para que no tengas que cargar datos dos veces."
                 },
                 {
                     "question": "¿Qué pasa después de la entrega?",
-                    "answer": "Te dejamos el sistema funcionando, te mostramos cómo usarlo y seguimos disponibles para soporte y mejoras."
+                    "answer": "Te dejamos todo funcionando en producción, capacitamos a tu equipo para usarlo y seguimos disponibles para soporte, ajustes o nuevas funciones cuando tu negocio crezca."
                 }
             ]
         },

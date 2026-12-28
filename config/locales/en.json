@@ -77,24 +77,22 @@
     "features": {
         "badge": "How we work",
         "headline": "How we take your idea to production",
-        "items": {
-            "fast": {
+        "subtitle": "A clear, three-step process with fixed scope, weekly deliveries, and zero surprises.",
+        "cta": "Let's talk",
+        "steps": [
+            {
                 "title": "Initial discovery",
-                "description": "We analyze your problem and define a scope that fits your budget."
+                "description": "We analyze your problem and define a fixed scope that fits your budget."
             },
-            "security": {
+            {
                 "title": "Rapid prototype",
-                "description": "You see a first version in days to validate the direction before scaling."
+                "description": "You see a working first version in days to validate the direction before scaling."
             },
-            "global": {
-                "title": "Transparent progress",
-                "description": "Weekly deliveries and a fixed budget, with no surprises along the way."
-            },
-            "analytics": {
-                "title": "Built to scale",
-                "description": "Your software stays ready to add new features as your business grows."
+            {
+                "title": "Weekly delivery & scale",
+                "description": "Weekly releases with a closed budget, built ready to grow with your business."
             }
-        }
+        ]
     },
     "socialProof": {
         "badge": "By the numbers",
@@ -238,33 +236,25 @@
     },
     "landing": {
         "faq": {
-            "title": "Everything on the table.",
-            "subtitle": "No dropdowns or hidden fine print. If you have another question, message us directly.",
+            "title": "What you need to know before we start.",
+            "subtitle": "Budgets, timelines, code ownership, and how we work week to week.",
             "cta": "Chat on WhatsApp",
             "items": [
                 {
-                    "question": "How much does a project cost?",
-                    "answer": "It depends on what you need, but we always work with a fixed budget and clear scope before starting. Tell us the problem you want to solve and we tell you the cost and timeline."
+                    "question": "How much does a project cost and how do payments work?",
+                    "answer": "We work with a fixed budget and clear scope before starting. You tell us what you need, we define a focused first version for your stage, and agree on milestone-based payments with no surprises."
                 },
                 {
-                    "question": "Do I have to pay monthly licenses or commissions?",
-                    "answer": "No. The software is built for your operation: no forced external licenses and 0% commission per order on your own delivery channel."
+                    "question": "Do I own the code or am I locked into a subscription?",
+                    "answer": "Both the code and infrastructure stay under your name. We do not charge monthly software licenses or sales commissions—you only cover your domain and hosting when needed."
                 },
                 {
-                    "question": "How long does the first version take?",
-                    "answer": "We build a first version in under 30 days — days or a few weeks depending on project size — and refine it with your feedback until it actually works for you."
-                },
-                {
-                    "question": "Do you work with businesses that are just starting out?",
-                    "answer": "Yes. We adapt the solution and budget to your current stage, from an online store or portfolio to a more complete point of sale."
-                },
-                {
-                    "question": "How do you connect AI to my tools?",
-                    "answer": "We integrate automations and AI with the tools you already use (spreadsheets, messaging, billing, stock) so you do not enter data twice or rely on manual steps."
+                    "question": "Can it connect with the tools I already use?",
+                    "answer": "Yes. We integrate with the tools you already rely on—spreadsheets, WhatsApp, billing, inventory, or payment gateways—so you never have to enter data twice."
                 },
                 {
                     "question": "What happens after delivery?",
-                    "answer": "We leave the system running, show you how to use it, and stay available for support and improvements."
+                    "answer": "We leave everything running in production, walk your team through how to use it, and remain available for support, tweaks, or new features as your business grows."
                 }
             ]
         },
